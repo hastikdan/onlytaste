@@ -4,8 +4,8 @@
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
 <style>
-body{margin:0;background:#FBFAF6}
-a{color:#B83A26}a:hover{color:#8E2A1A}
+body{margin:0;background:#1B2533}
+a{color:#F1D27A}a:hover{color:#FFFFFF}
 </style>
 
 <style>
@@ -44,118 +44,96 @@ html{-webkit-text-size-adjust:100%}
 </head><body>
 <div id="root"></div>
 <template id="tpl">
-<div style="font-family: Manrope, system-ui, sans-serif; color: #1B2533; background: #FBFAF6; width: 100%;">
-
-  <!-- NAV -->
-  <header style="border-bottom: 1px solid #E3DED3;">
-    <nav style="max-width: 1280px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;">
-      <a href="#top" style="font-family: Fraunces, Georgia, serif; font-size: 28px; font-weight: 600; letter-spacing: -0.02em; color: #1B2533; text-decoration: none;">only<span style="font-style: italic; font-weight: 400; color: {{accent}};"> taste</span></a>
-      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500;">
-        <a href="#koncepty" style="color: #1B2533; text-decoration: none;">Koncepty</a>
-        <a href="#jak" style="color: #1B2533; text-decoration: none;">Jak to funguje</a>
-        <a href="koncepty.html" style="color: #1B2533; text-decoration: none;">Ceník</a>
-        <a href="#adela" style="color: #1B2533; text-decoration: none;">O mně</a>
-        <a href="#poptavka" style="background: #1B2533; color: #FBFAF6; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: 600; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center;">Domluvit ochutnávku</a>
+<div style="font-family: Manrope, system-ui, sans-serif; color: #FBFAF6; background: #1B2533; width: 100%;">
+  <header style="border-bottom: 1px solid #364254;">
+    <nav style="max-width: 1280px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;">
+      <a href="#top" style="font-family: Fraunces, Georgia, serif; font-size: 28px; font-weight: 600; color: #FBFAF6; text-decoration: none;">only<span style="font-style: italic; font-weight: 400; color: #F1D27A;"> taste</span> <span style="font-family: Manrope, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #B9C0CC;">PRO CATERINGY</span></a>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 15px; font-weight: 500;">
+        <a href="#koncepty" style="color: #FBFAF6; text-decoration: none;">Koncepty</a>
+        <a href="#marketing" style="color: #FBFAF6; text-decoration: none;">Marketing</a>
+        <a href="#adela" style="color: #FBFAF6; text-decoration: none;">O mně</a>
+        <a href="#spoluprace" style="color: #FBFAF6; text-decoration: none;">Ceník</a>
+        <a href="#poptavka" style="background: #F1D27A; color: #1B2533; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: 700; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center;">Domluvit ochutnávku</a>
       </div>
     </nav>
   </header>
 
   <!-- HERO -->
-  <section id="top" style="max-width: 1280px; margin: 0 auto; padding: 72px 32px 96px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 56px; align-items: center;">
-    <div style="display: flex; flex-direction: column; gap: 28px;">
-      <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: {{accent}};">Šéfkuchařka &amp; marketérka · pro cateringy a agentury</p>
-      <h1 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(48px, 6.4vw, 92px); line-height: 0.98; letter-spacing: -0.03em;">Uvařím to.<br><span style="font-style: italic; color: {{accent}};">A prodám to.</span></h1>
-      <p style="margin: 0; font-size: 20px; line-height: 1.55; color: #3A4352; max-width: 540px;">Cateringům a eventovým agenturám dodávám hotové gastro koncepty, živou stanici na akci a kampaň, která je prodá vašim klientům. Vy vaříte a obsluhujete, já přidám příběh, menu a poptávku.</p>
+  <section id="top" style="max-width: 1280px; margin: 0 auto; padding: 88px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 56px; align-items: center;">
+    <div style="display: flex; flex-direction: column; gap: 24px;">
+      <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #F1D27A;">Šéfkuchařka &amp; marketérka pro cateringy a agentury</p>
+      <h1 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(48px, 6vw, 92px); line-height: 0.96; letter-spacing: -0.03em;">Uvařím to.<br><span style="font-style: italic; color: #F1D27A;">A prodám to.</span></h1>
+      <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #D3D8E0; max-width: 560px;">Kuchaře máte. Někoho, kdo jídlu dá příběh a vašim klientům ho prodá, většinou ne. Dodám vám hotové gastro koncepty, sezónní menu, živou stanici na akci - a kampaň, která to všechno prodá.</p>
       <div style="display: flex; flex-wrap: wrap; gap: 12px;">
-        <a href="#poptavka" style="background: {{accent}}; color: #FFFFFF; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 700; font-size: 16px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center;">Ochutnávka zdarma</a>
-        <a href="koncepty.html" style="border: 1.5px solid #1B2533; color: #1B2533; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 600; font-size: 16px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center;">Koncepty a ceník</a>
+        <a href="#poptavka" style="background: #F1D27A; color: #1B2533; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 700; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center;">Ochutnávka zdarma</a>
+        <a href="#spoluprace" style="border: 1.5px solid #FBFAF6; color: #FBFAF6; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 600; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center;">Ceník spolupráce</a>
       </div>
-      <div style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 14px; color: #5A6272; padding-top: 8px; border-top: 1px solid #E3DED3;">
-        <span><strong style="color: #1B2533;">12</strong> konceptů</span>
-        <span><strong style="color: #1B2533;">4</strong> sezónní menu ročně</span>
-        <span><strong style="color: #1B2533;">15 let</strong> marketingu</span>
-        <span>jen pár akcí měsíčně</span>
-      </div>
-    </div>
-    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;">
-      <img src="img/hero-adela.jpg" alt="Adéla, šéfkuchařka a marketérka" style="grid-row: span 2; display: block; width: 100%; height: 100%; min-height: 520px; object-fit: cover; border-radius: 4px;">
-      <img src="img/hero-menu.jpg" alt="Tagliatelle al ragù z menu Italské vzpomínky" style="display: block; width: 100%; height: 100%; min-height: 252px; object-fit: cover; border-radius: 4px;">
-      <div style="background: #F1D27A; border-radius: 4px; min-height: 252px; display: flex; flex-direction: column; justify-content: space-between; padding: 20px; box-sizing: border-box;">
-        <span style="font-family: Fraunces, Georgia, serif; font-size: 24px; line-height: 1.15; font-style: italic;">Hlad je přízemní, chuť je nebeská.</span>
-        <span style="font-size: 13px; font-weight: 600;">Only Taste</span>
+      <div style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; color: #B9C0CC; padding-top: 8px; border-top: 1px solid #364254;">
+        <span><strong style="color: #FBFAF6;">12</strong> konceptů</span>
+        <span><strong style="color: #FBFAF6;">4</strong> sezónní menu ročně</span>
+        <span><strong style="color: #FBFAF6;">15 let</strong> marketingu</span>
+        <span>Jen pár akcí měsíčně</span>
       </div>
     </div>
+    <img src="img/akce-stul.jpg" alt="Večeře pro hosty na firemní akci" style="display: block; width: 100%; height: 100%; min-height: 520px; object-fit: cover; border-radius: 4px;">
   </section>
 
-  <!-- B2B TRIAD -->
-  <section style="background: #F1D27A; color: #1B2533;">
-    <div style="max-width: 1280px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 40px;">
-      <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px;">
-        <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;">Kuchařka × marketérka</p>
-        <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(38px, 4.6vw, 64px); line-height: 1.02; letter-spacing: -0.02em;">Kuchaře máte. <span style="font-style: italic;">Někoho, kdo jídlo prodá, ne.</span></h2>
-        <p style="margin: 0; font-size: 18px; line-height: 1.6;">Šéfkuchařka a 15 let marketingu v jedné osobě. Proto dodávám nejen menu, ale i poptávku po něm.</p>
-      </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px;">
-        <div style="background: #FBFAF6; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 10px;">
-          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}};">Kuchyně</span>
-          <h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 26px;">12 konceptů, 4 sezóny</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A4352;">Receptury s kalkulací a alergeny, ochutnávka a zaškolení vašeho týmu.</p>
+  <!-- CHEF x MARKETER -->
+  <section style="background: #FBFAF6; color: #1B2533;">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px;">
+      <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); letter-spacing: -0.02em; line-height: 1.05;">Kuchařka × marketérka.<br><span style="font-style: italic; color: #B83A26;">Vzácná kombinace.</span></h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0; border: 1px solid #D8D1C2; border-radius: 6px; overflow: hidden; background: #FFFFFF;">
+        <div style="padding: 32px; display: flex; flex-direction: column; gap: 16px; border-right: 1px solid #D8D1C2;">
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #B83A26;">Jako kuchařka</span>
+          <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.55; color: #3A4352;">
+            <li>Jídlo s chutí domova a šéfkuchařskou přesností</li>
+            <li>Sezónní menu a receptury s kalkulací a alergeny</li>
+            <li>Živá stanice a vyprávění přímo před hosty</li>
+            <li>Česká klasika, Itálie, pečení, longevity</li>
+          </ul>
         </div>
-        <div style="background: #FBFAF6; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 10px;">
-          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}};">Na akci</span>
-          <h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 26px;">Živá stanice s tváří</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A4352;">Vařím přímo před vašimi hosty a vyprávím příběh každého jídla.</p>
+        <div style="padding: 32px; display: flex; flex-direction: column; gap: 16px; border-right: 1px solid #D8D1C2;">
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #B83A26;">Jako marketérka</span>
+          <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.55; color: #3A4352;">
+            <li>Příběh a brand ke každému konceptu</li>
+            <li>Mailing vašim klientům před každou sezónou</li>
+            <li>Obsah na LinkedIn a Instagram, foto z akcí</li>
+            <li>Report s čísly: poptávky, zakázky, dosah</li>
+          </ul>
         </div>
-        <div style="background: #FBFAF6; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 10px;">
-          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}};">Marketing</span>
-          <h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 26px;">Kampaň ke konceptu</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A4352;">Mailing klientům, obsah na sítě, prodejní kit a report s čísly. Bez agentury.</p>
+        <div style="padding: 32px; display: flex; flex-direction: column; gap: 16px; background: #1B2533; color: #FBFAF6;">
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #F1D27A;">Co z toho máte vy</span>
+          <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.55;">
+            <li>Nový produkt i poptávku po něm</li>
+            <li>Důvod volat klientům 4× ročně</li>
+            <li>Prémiové akce místo obecného rautu</li>
+            <li>Žádná agentura, žádný čas vašeho šéfkuchaře</li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
 
   <!-- CONCEPTS -->
-  <section id="koncepty" style="background: #FFFFFF; border-bottom: 1px solid #E3DED3;">
-    <div style="max-width: 1280px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px;">
-      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px;">
-        <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); letter-spacing: -0.02em; line-height: 1.05;">Pět konceptů<br>do vaší nabídky</h2>
-        <p style="margin: 0; max-width: 440px; font-size: 17px; line-height: 1.6; color: #3A4352;">Každý se čtyřmi sezónními menu, veganskou a bezlepkovou variantou a kartičkami s příběhem v češtině i angličtině.</p>
-      </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
-        <sc-for list="{{concepts}}" as="c" hint-placeholder-count="5">
-          <article style="border: 1px solid #E3DED3; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; background: #FBFAF6;">
-            <img src="{{c.photo}}" alt="{{c.alt}}" style="display: block; width: 100%; height: 160px; object-fit: cover; background: #E8E1D3;">
-            <div style="padding: 22px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1;">
-              <div style="display: flex; flex-direction: column; gap: 2px;"><h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 24px;">{{c.name}}</h3><span style="font-size: 13px; font-style: italic; color: #5A6272;">{{c.en}}</span></div>
-              <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A4352; flex-grow: 1;">{{c.story}}</p>
-              <span style="font-size: 13px; font-weight: 700; color: {{accent}};">{{c.format}}</span>
-            </div>
-          </article>
-        </sc-for>
-      </div>
-      <div style="display: flex; flex-direction: column; gap: 24px; border-top: 1px solid #E3DED3; padding-top: 40px;">
-        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px;">
-          <h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(28px, 3vw, 40px); letter-spacing: -0.01em;">Koncepty ze světa</h3>
-          <p style="margin: 0; max-width: 440px; font-size: 16px; line-height: 1.6; color: #3A4352;">Na přání do vaší sezónní nabídky. Každý nejdřív v jedné verzi a s ochutnávkou.</p>
-        </div>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px;">
-          <sc-for list="{{world}}" as="w" hint-placeholder-count="7">
-            <article style="border: 1px solid #E3DED3; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; background: #FBFAF6;">
-              <img src="{{w.photo}}" alt="{{w.name}}" style="display: block; width: 100%; height: 140px; object-fit: cover; background: #E8E1D3;">
-              <div style="padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; flex-grow: 1;">
-              <div style="display: flex; flex-direction: column; gap: 2px;"><h4 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 20px;">{{w.name}}</h4><span style="font-size: 13px; font-style: italic; color: #5A6272;">{{w.en}}</span></div>
-              <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #3A4352; flex-grow: 1;">{{w.dishes}}</p>
-              <span style="font-size: 13px; font-weight: 700; color: {{accent}};">{{w.when}}</span>
-              </div>
-            </article>
-          </sc-for>
-        </div>
-      </div>
+  <section id="koncepty" style="max-width: 1280px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px;">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px;">
+      <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); letter-spacing: -0.02em;">12 konceptů do vaší nabídky</h2>
+      <p style="margin: 0; max-width: 440px; font-size: 17px; line-height: 1.6; color: #D3D8E0;">Každý se čtyřmi sezónními menu, veganskou a bezlepkovou variantou, kartičkami CZ/EN a fotkami pro váš sales.</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;">
+      <sc-for list="{{concepts}}" as="c" hint-placeholder-count="12">
+        <article style="border: 1px solid #364254; border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 12px; background: #222E3F; overflow: hidden;">
+          <img src="{{c.photo}}" alt="{{c.name}}" style="display: block; width: calc(100% + 48px); margin: -24px -24px 4px; height: 170px; object-fit: cover;">
+          <h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 24px; color: #FBFAF6;">{{c.name}}</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #D3D8E0; flex-grow: 1;">{{c.story}}</p>
+          <span style="font-size: 13px; color: #F1D27A; font-weight: 600;">{{c.format}}</span>
+        </article>
+      </sc-for>
     </div>
   </section>
 
-  <!-- MEMORY PICKER (concept demo) -->
+  <div style="background: #FBFAF6; color: #1B2533;">
+<!-- MEMORY PICKER (concept demo) -->
   <section style="background: #1B2533; color: #FBFAF6;">
     <div style="max-width: 1280px; margin: 0 auto; padding: 104px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 64px; align-items: start;">
       <div style="display: flex; flex-direction: column; gap: 24px;">
@@ -169,12 +147,12 @@ html{-webkit-text-size-adjust:100%}
         </div>
       </div>
       <div style="background: #FBFAF6; color: #1B2533; border-radius: 6px; padding: 40px; display: flex; flex-direction: column; gap: 20px;">
-        <img src="{{picked.photo}}" alt="{{picked.title}}" style="display: block; width: calc(100% + 80px); margin: -40px -40px 4px; height: 220px; object-fit: cover; border-radius: 6px 6px 0 0;"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}};">Menu pro akci</span>
+        <img src="{{picked.photo}}" alt="{{picked.title}}" style="display: block; width: calc(100% + 80px); margin: -40px -40px 4px; height: 220px; object-fit: cover; border-radius: 6px 6px 0 0;"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #B83A26;">Menu pro akci</span>
         <h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 36px; line-height: 1.1;">{{picked.title}}</h3>
         <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column;">
           <sc-for list="{{picked.courses}}" as="c" hint-placeholder-count="4">
             <li style="display: flex; gap: 18px; padding: 14px 0; border-bottom: 1px dashed #D8D1C2; font-size: 16px; line-height: 1.45;">
-              <span style="font-family: Fraunces, Georgia, serif; font-style: italic; color: {{accent}}; min-width: 28px;">{{c.n}}</span>
+              <span style="font-family: Fraunces, Georgia, serif; font-style: italic; color: #B83A26; min-width: 28px;">{{c.n}}</span>
               <span>{{c.dish}}</span>
             </li>
           </sc-for>
@@ -184,10 +162,12 @@ html{-webkit-text-size-adjust:100%}
     </div>
   </section>
 
-  <!-- LIVE STATION -->
+  </div>
+<div style="background: #FBFAF6; color: #1B2533;">
+<!-- LIVE STATION -->
   <section id="stanice" style="max-width: 1280px; margin: 0 auto; padding: 104px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 56px; align-items: start;">
     <div style="display: flex; flex-direction: column; gap: 20px;">
-      <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: {{accent}};">Co je živá stanice</p>
+      <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #B83A26;">Co je živá stanice</p>
       <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); line-height: 1.04; letter-spacing: -0.02em;">Jedno místo na rautu, <span style="font-style: italic;">kde se jídlo děje před očima.</span></h2>
       <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3A4352;">Pult na vaší akci, u kterého před hosty dokončuji a servíruji jedno až dvě jídla z konceptu: válím těstoviny, smažím bramboráky, vařím ovocné knedlíky. A ke každému jídlu přidám příběh. Zbytek rautu běží pod vaším vedením.</p>
       <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #5A6272;">Až 4 hodiny, až 100 hostů. 12 000 Kč za akci.</p>
@@ -195,7 +175,7 @@ html{-webkit-text-size-adjust:100%}
     </div>
     <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 1px solid #D8D1C2; border-radius: 6px; overflow: hidden; background: #FFFFFF;">
       <div style="padding: 28px; display: flex; flex-direction: column; gap: 14px; border-right: 1px solid #D8D1C2;">
-        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}};">Zajistí catering</span>
+        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #B83A26;">Zajistí catering</span>
         <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5; color: #3A4352;">
           <li>Suroviny a přípravu ve své kuchyni</li>
           <li>Převoz a vybavení stanice (pult, indukce, nádobí)</li>
@@ -204,7 +184,7 @@ html{-webkit-text-size-adjust:100%}
         </ul>
       </div>
       <div style="padding: 28px; display: flex; flex-direction: column; gap: 14px;">
-        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}};">Přinesu já</span>
+        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #B83A26;">Přinesu já</span>
         <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5; color: #3A4352;">
           <li>Receptury a briefing vašeho týmu</li>
           <li>Vaření a servis na stanici</li>
@@ -215,28 +195,47 @@ html{-webkit-text-size-adjust:100%}
     </div>
   </section>
 
-  <!-- HOW IT WORKS -->
+  </div>
+<!-- MARKETING -->
+  <section id="marketing" style="background: #F1D27A; color: #1B2533;">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 96px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 56px; align-items: start;">
+      <div style="display: flex; flex-direction: column; gap: 18px;">
+        <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); line-height: 1.02; letter-spacing: -0.02em;">Marketing, <span style="font-style: italic;">který je v ceně.</span></h2>
+        <p style="margin: 0; font-size: 18px; line-height: 1.6;">Většina cateringů prodává fotkami rautových stolů. Já vám dodám příběh, který vaši klienti převyprávějí svým hostům - a kampaň, která ho dostane k nim.</p>
+      </div>
+      <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column;">
+        <li style="display: flex; gap: 18px; padding: 16px 0; border-top: 1px solid rgba(27,37,51,0.25);"><span style="font-family: Fraunces, Georgia, serif; font-style: italic; font-size: 22px; min-width: 32px;">01</span><span style="font-size: 17px; line-height: 1.5;"><strong>Brand a prodejní kit</strong> - příběh, menu karty, 5 slidů do vašich nabídek</span></li>
+        <li style="display: flex; gap: 18px; padding: 16px 0; border-top: 1px solid rgba(27,37,51,0.25);"><span style="font-family: Fraunces, Georgia, serif; font-style: italic; font-size: 22px; min-width: 32px;">02</span><span style="font-size: 17px; line-height: 1.5;"><strong>Mailing k sezóně</strong> - 6 týdnů předem vašim firemním klientům</span></li>
+        <li style="display: flex; gap: 18px; padding: 16px 0; border-top: 1px solid rgba(27,37,51,0.25);"><span style="font-family: Fraunces, Georgia, serif; font-style: italic; font-size: 22px; min-width: 32px;">03</span><span style="font-size: 17px; line-height: 1.5;"><strong>8 příspěvků za sezónu</strong> - LinkedIn a Instagram</span></li>
+        <li style="display: flex; gap: 18px; padding: 16px 0; border-top: 1px solid rgba(27,37,51,0.25);"><span style="font-family: Fraunces, Georgia, serif; font-style: italic; font-size: 22px; min-width: 32px;">04</span><span style="font-size: 17px; line-height: 1.5;"><strong>Obsah z akcí do 48 hodin</strong> - foto, video, case study</span></li>
+        <li style="display: flex; gap: 18px; padding: 16px 0; border-top: 1px solid rgba(27,37,51,0.25); border-bottom: 1px solid rgba(27,37,51,0.25);"><span style="font-family: Fraunces, Georgia, serif; font-style: italic; font-size: 22px; min-width: 32px;">05</span><span style="font-size: 17px; line-height: 1.5;"><strong>Report každou sezónu</strong> - poptávky, zakázky, dosah</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <div style="background: #FBFAF6; color: #1B2533;">
+<!-- HOW IT WORKS -->
   <section id="jak" style="background: #FFFFFF; border-top: 1px solid #E3DED3; border-bottom: 1px solid #E3DED3;">
     <div style="max-width: 1280px; margin: 0 auto; padding: 104px 32px; display: flex; flex-direction: column; gap: 56px;">
       <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); letter-spacing: -0.02em;">Jak to funguje</h2>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px;">
         <div style="display: flex; flex-direction: column; gap: 14px; border-top: 2px solid #1B2533; padding-top: 24px;">
-          <span style="font-family: Fraunces, Georgia, serif; font-size: 48px; font-style: italic; color: {{accent}}; line-height: 1;">01</span>
+          <span style="font-family: Fraunces, Georgia, serif; font-size: 48px; font-style: italic; color: #B83A26; line-height: 1;">01</span>
           <h3 style="margin: 0; font-size: 20px; font-weight: 700;">Ochutnávka zdarma</h3>
           <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3A4352;">Ve vaší kuchyni uvařím 6 jídel z konceptu, který vás zajímá.</p>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px; border-top: 2px solid #1B2533; padding-top: 24px;">
-          <span style="font-family: Fraunces, Georgia, serif; font-size: 48px; font-style: italic; color: {{accent}}; line-height: 1;">02</span>
+          <span style="font-family: Fraunces, Georgia, serif; font-size: 48px; font-style: italic; color: #B83A26; line-height: 1;">02</span>
           <h3 style="margin: 0; font-size: 20px; font-weight: 700;">Koncept a menu</h3>
           <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3A4352;">Vybereme koncept a sezónu, dostanete receptury s kalkulací.</p>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px; border-top: 2px solid #1B2533; padding-top: 24px;">
-          <span style="font-family: Fraunces, Georgia, serif; font-size: 48px; font-style: italic; color: {{accent}}; line-height: 1;">03</span>
+          <span style="font-family: Fraunces, Georgia, serif; font-size: 48px; font-style: italic; color: #B83A26; line-height: 1;">03</span>
           <h3 style="margin: 0; font-size: 20px; font-weight: 700;">Kampaň klientům</h3>
           <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3A4352;">Připravím mailing, obsah a prodejní kit. Vy schválíte a posíláte.</p>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px; border-top: 2px solid #1B2533; padding-top: 24px;">
-          <span style="font-family: Fraunces, Georgia, serif; font-size: 48px; font-style: italic; color: {{accent}}; line-height: 1;">04</span>
+          <span style="font-family: Fraunces, Georgia, serif; font-size: 48px; font-style: italic; color: #B83A26; line-height: 1;">04</span>
           <h3 style="margin: 0; font-size: 20px; font-weight: 700;">Akce</h3>
           <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3A4352;">Na akci vedu živou stanici. Do 48 hodin máte fotky a case study.</p>
         </div>
@@ -244,12 +243,14 @@ html{-webkit-text-size-adjust:100%}
     </div>
   </section>
 
-  <!-- SEASONAL MENU -->
+  </div>
+<div style="background: #FBFAF6; color: #1B2533;">
+<!-- SEASONAL MENU -->
   <section id="menu" style="background: #F1EBDF;">
     <div style="max-width: 1280px; margin: 0 auto; padding: 104px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 64px; align-items: center;">
       <img src="img/sezona-podzim.jpg" alt="Dýňový krém s praženými semínky" style="display: block; width: 100%; height: 100%; min-height: 560px; object-fit: cover; border-radius: 4px;">
       <div style="background: #FBFAF6; border: 1px solid #D8D1C2; padding: 56px 48px; display: flex; flex-direction: column; gap: 8px; text-align: center;">
-        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: {{accent}};">Sezónní menu · ukázka</span>
+        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #B83A26;">Sezónní menu · ukázka</span>
         <h2 style="margin: 0 0 24px; font-family: Fraunces, Georgia, serif; font-weight: 400; font-style: italic; font-size: 44px;">Podzim v Čechách</h2>
         <sc-for list="{{season}}" as="s" hint-placeholder-count="5">
           <div style="padding: 16px 0; border-top: 1px solid #E3DED3;">
@@ -262,10 +263,30 @@ html{-webkit-text-size-adjust:100%}
     </div>
   </section>
 
-  <!-- ABOUT -->
+  </div>
+<!-- MODELS -->
+  <section id="spoluprace" style="background: #FBFAF6; color: #1B2533;">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px;">
+      <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); letter-spacing: -0.02em;">Jak spolupracovat</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px;">
+        <sc-for list="{{models}}" as="m" hint-placeholder-count="4">
+          <article style="{{m.cardStyle}}">
+            <img src="{{m.photo}}" alt="{{m.title}}" style="display: block; width: calc(100% + 56px); margin: -28px -28px 4px; height: 170px; object-fit: cover;"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #B83A26;">{{m.tag}}</span>
+            <h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 26px;">{{m.title}}</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A4352; flex-grow: 1;">{{m.body}}</p>
+            <div style="padding-top: 14px; border-top: 1px solid #E3DED3; font-size: 15px;"><strong>{{m.price}}</strong></div>
+          </article>
+        </sc-for>
+      </div>
+      <p style="margin: 0; font-size: 15px; color: #3A4352;">Ceny bez DPH. Vy vaříte, obsluhujete a vlastníte klienta - já dodám koncept, receptury, marketing a tvář na stanici.</p>
+    </div>
+  </section>
+
+  <div style="background: #FBFAF6; color: #1B2533;">
+<!-- ABOUT -->
   <section id="adela" style="max-width: 1280px; margin: 0 auto; padding: 104px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 64px; align-items: center;">
     <div style="display: flex; flex-direction: column; gap: 24px;">
-      <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: {{accent}};">Adéla · šéfkuchařka a marketérka</p>
+      <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #B83A26;">Adéla · šéfkuchařka a marketérka</p>
       <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(40px, 4.6vw, 68px); line-height: 1; letter-spacing: -0.02em;">Myslím, vařím,<br><span style="font-style: italic;">tedy jsem.</span></h2>
       <p style="margin: 0; font-size: 18px; line-height: 1.65; color: #3A4352;">Vařím na úrovni šéfkuchařky a mám za sebou 15 let v marketingu. Ta kombinace je vzácná: uvařím jídlo, které si lidé pamatují, a umím ho prodat. Vždycky přesahuju hranici receptů - protože jídlo připravené s láskou tvoří ty nejhezčí vzpomínky.</p>
       <p style="margin: 0; font-family: Fraunces, Georgia, serif; font-style: italic; font-size: 22px; line-height: 1.45; color: #1B2533;">„Miluju, když kuchyň voní borůvkovým koláčem a když ještě týden cítím bramboráky v obýváku.“</p>
@@ -280,15 +301,17 @@ html{-webkit-text-size-adjust:100%}
     <img src="img/o-mne-adela.jpg" alt="Adéla Teznerová" style="display: block; width: 100%; height: 100%; min-height: 620px; object-fit: cover; border-radius: 4px;">
   </section>
 
-  <!-- SCHOOLS & BRANDS -->
-  <section id="spoluprace" style="max-width: 1280px; margin: 0 auto; padding: 104px 32px; display: flex; flex-direction: column; gap: 40px;">
+  </div>
+<div style="background: #FBFAF6; color: #1B2533;">
+<!-- SCHOOLS & BRANDS -->
+  <section id="skoly" style="max-width: 1280px; margin: 0 auto; padding: 104px 32px; display: flex; flex-direction: column; gap: 40px;">
     <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px;">
       <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); letter-spacing: -0.02em; line-height: 1.05;">Kuchařské školy<br>a značky</h2>
       <p style="margin: 0; max-width: 460px; font-size: 17px; line-height: 1.6; color: #3A4352;">Kromě cateringů spolupracuji s kuchařskými studii a výrobci kuchyňského vybavení. Vždy v profesionálním nebo veřejném prostoru.</p>
     </div>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
       <article style="background: #FFFFFF; border: 1px solid #E3DED3; border-radius: 6px; padding: 32px; display: flex; flex-direction: column; gap: 14px;">
-        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: {{accent}};">Pro kuchařská studia</span>
+        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #B83A26;">Pro kuchařská studia</span>
         <h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 28px;">Kurzy a firemní programy</h3>
         <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; line-height: 1.55; color: #3A4352;">
           <li>Kurzy podle mých konceptů jako hostující lektorka</li>
@@ -297,7 +320,7 @@ html{-webkit-text-size-adjust:100%}
         </ul>
       </article>
       <article style="background: #FFFFFF; border: 1px solid #E3DED3; border-radius: 6px; padding: 32px; display: flex; flex-direction: column; gap: 14px;">
-        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: {{accent}};">Pro výrobce nádobí a vybavení</span>
+        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #B83A26;">Pro výrobce nádobí a vybavení</span>
         <h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 28px;">Showcase na akcích</h3>
         <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 16px; line-height: 1.55; color: #3A4352;">
           <li>Vařím na vašem nádobí před stovkami hostů firemních akcí</li>
@@ -308,70 +331,27 @@ html{-webkit-text-size-adjust:100%}
     </div>
   </section>
 
-  <!-- REFERENCES -->
-  <section style="background: #FFFFFF; border-top: 1px solid #E3DED3; border-bottom: 1px solid #E3DED3;">
-    <div style="max-width: 1280px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 48px;">
-      <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); letter-spacing: -0.02em;">Spolupracovali jsme</h2>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px;">
-        <figure style="margin: 0; background: #FBFAF6; border: 1px dashed #C9C1B0; padding: 32px; display: flex; flex-direction: column; gap: 20px;">
-          <blockquote style="margin: 0; font-family: Fraunces, Georgia, serif; font-size: 21px; line-height: 1.45; color: #5A6272;">[Reference cateringu - stanice na vánočním večírku]</blockquote>
-          <figcaption style="font-size: 14px; font-weight: 600; color: #5A6272;">[Jméno, catering]</figcaption>
-        </figure>
-        <figure style="margin: 0; background: #FBFAF6; border: 1px dashed #C9C1B0; padding: 32px; display: flex; flex-direction: column; gap: 20px;">
-          <blockquote style="margin: 0; font-family: Fraunces, Georgia, serif; font-size: 21px; line-height: 1.45; color: #5A6272;">[Reference - výsledek kampaně: poptávky, zakázky]</blockquote>
-          <figcaption style="font-size: 14px; font-weight: 600; color: #5A6272;">[Jméno, catering]</figcaption>
-        </figure>
-        <figure style="margin: 0; background: #FBFAF6; border: 1px dashed #C9C1B0; padding: 32px; display: flex; flex-direction: column; gap: 20px;">
-          <blockquote style="margin: 0; font-family: Fraunces, Georgia, serif; font-size: 21px; line-height: 1.45; color: #5A6272;">[Reference eventové agentury]</blockquote>
-          <figcaption style="font-size: 14px; font-weight: 600; color: #5A6272;">[Agentura, akce]</figcaption>
-        </figure>
-      </div>
+  </div>
+<!-- PILOT + FORM -->
+  <section id="poptavka" style="max-width: 1080px; margin: 0 auto; padding: 96px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 48px; align-items: start;">
+    <div style="display: flex; flex-direction: column; gap: 16px;">
+      <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); line-height: 1.02;">Začněme <span style="font-style: italic; color: #F1D27A;">ochutnávkou.</span></h2>
+      <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 10px; font-size: 17px; line-height: 1.55; color: #D3D8E0;">
+        <li>Ochutnávka zdarma ve vaší kuchyni: 6 jídel z vybraného konceptu</li>
+        <li>První akce za polovinu: 6 000 Kč místo 12 000 Kč</li>
+        <li>Fotky a ohlasy hostů z pilotu do vašeho salesu</li>
+      </ul>
+      <p style="margin: 0; font-size: 15px; color: #B9C0CC;">Beru jen několik akcí měsíčně. Adéla Teznerová · [TELEFON] · [E-MAIL]</p>
     </div>
+    <form style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; background: #FBFAF6; color: #1B2533; padding: 28px; border-radius: 6px;">
+      <div style="display: flex; flex-direction: column; gap: 6px;"><label for="p-firma" style="font-size: 13px; font-weight: 700;">Catering / agentura</label><input id="p-firma" type="text" style="height: 48px; border: 1px solid #C9C1B0; border-radius: 4px; padding: 0 12px; font: inherit; background: #FFFFFF; color: #1B2533;"></div>
+      <div style="display: flex; flex-direction: column; gap: 6px;"><label for="p-jmeno" style="font-size: 13px; font-weight: 700;">Jméno</label><input id="p-jmeno" type="text" style="height: 48px; border: 1px solid #C9C1B0; border-radius: 4px; padding: 0 12px; font: inherit; background: #FFFFFF; color: #1B2533;"></div>
+      <div style="grid-column: span 2; display: flex; flex-direction: column; gap: 6px;"><label for="p-koncept" style="font-size: 13px; font-weight: 700;">Co vás zajímá</label><select id="p-koncept" style="height: 48px; border: 1px solid #C9C1B0; border-radius: 4px; padding: 0 12px; font: inherit; background: #FFFFFF; color: #1B2533;"><option>Stanice na konkrétní akci</option><option>Licence sezónního menu</option><option>Marketing ke konceptu</option><option>Roční partnerství</option></select></div>
+      <div style="grid-column: span 2; display: flex; flex-direction: column; gap: 6px;"><label for="p-email" style="font-size: 13px; font-weight: 700;">E-mail nebo telefon</label><input id="p-email" type="text" style="height: 48px; border: 1px solid #C9C1B0; border-radius: 4px; padding: 0 12px; font: inherit; background: #FFFFFF; color: #1B2533;"></div>
+      <button type="button" onclick="sendInquiry()" style="grid-column: span 2; height: 56px; border: 0; border-radius: 999px; background: #1B2533; color: #FBFAF6; font: inherit; font-weight: 700; font-size: 16px; cursor: pointer;">Domluvit ochutnávku</button>
+    </form>
   </section>
-
-  <!-- INQUIRY -->
-  <section id="poptavka" style="background: #F1EBDF;">
-    <div style="max-width: 1080px; margin: 0 auto; padding: 104px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 56px;">
-      <div style="display: flex; flex-direction: column; gap: 20px;">
-        <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.02; letter-spacing: -0.02em;">Začněme<br><span style="font-style: italic; color: {{accent}};">ochutnávkou</span></h2>
-        <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 17px; line-height: 1.55; color: #3A4352;">
-          <li>Ochutnávka zdarma ve vaší kuchyni</li>
-          <li>První akce za polovinu: 6 000 Kč</li>
-          <li>Fotky a ohlasy hostů do vašeho salesu</li>
-        </ul>
-        <a href="#poptavka" style="align-self: flex-start; font-weight: 700; color: #1B2533; text-decoration: none; border-bottom: 2px solid {{accent}}; padding: 10px 0;">[TELEFON] · [E-MAIL]</a>
-      </div>
-      <form style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; background: #FBFAF6; padding: 32px; border-radius: 6px; border: 1px solid #D8D1C2;">
-        <div style="display: flex; flex-direction: column; gap: 8px;">
-          <label for="f-firma" style="font-size: 13px; font-weight: 700;">Firma (catering, agentura, studio, značka)</label>
-          <input id="f-firma" type="text" style="height: 48px; border: 1px solid #C9C1B0; border-radius: 4px; padding: 0 12px; font: inherit; background: #FFFFFF; color: #1B2533;">
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 8px;">
-          <label for="f-jmeno" style="font-size: 13px; font-weight: 700;">Jméno</label>
-          <input id="f-jmeno" type="text" style="height: 48px; border: 1px solid #C9C1B0; border-radius: 4px; padding: 0 12px; font: inherit; background: #FFFFFF; color: #1B2533;">
-        </div>
-        <div style="grid-column: span 2; display: flex; flex-direction: column; gap: 8px;">
-          <label for="f-typ" style="font-size: 13px; font-weight: 700;">Co vás zajímá</label>
-          <select id="f-typ" style="height: 48px; border: 1px solid #C9C1B0; border-radius: 4px; padding: 0 12px; font: inherit; background: #FFFFFF; color: #1B2533;"><option>Živá stanice na konkrétní akci</option><option>Licence sezónního menu</option><option>Marketing ke konceptu</option><option>Roční partnerství</option><option>Kurz nebo team-building (kuchařské studio)</option><option>Spolupráce se značkou</option></select>
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 8px;">
-          <label for="f-datum" style="font-size: 13px; font-weight: 700;">Termín akce (pokud víte)</label>
-          <input id="f-datum" type="date" style="height: 48px; border: 1px solid #C9C1B0; border-radius: 4px; padding: 0 12px; font: inherit; background: #FFFFFF; color: #1B2533;">
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 8px;">
-          <label for="f-host" style="font-size: 13px; font-weight: 700;">Počet hostů</label>
-          <input id="f-host" type="number" min="1" value="80" style="height: 48px; border: 1px solid #C9C1B0; border-radius: 4px; padding: 0 12px; font: inherit; background: #FFFFFF; color: #1B2533;">
-        </div>
-        <div style="grid-column: span 2; display: flex; flex-direction: column; gap: 8px;">
-          <label for="f-tel" style="font-size: 13px; font-weight: 700;">E-mail nebo telefon</label>
-          <input id="f-tel" type="text" style="height: 48px; border: 1px solid #C9C1B0; border-radius: 4px; padding: 0 12px; font: inherit; background: #FFFFFF; color: #1B2533;">
-        </div>
-        <button type="button" onclick="sendInquiry()" style="grid-column: span 2; height: 56px; border: 0; border-radius: 999px; background: {{accent}}; color: #FFFFFF; font: inherit; font-weight: 700; font-size: 16px; cursor: pointer;">Domluvit ochutnávku</button>
-      </form>
-    </div>
-  </section>
-
-  <!-- DOWNLOADS -->
+<!-- DOWNLOADS -->
   <section id="ke-stazeni" style="background: #1B2533; color: #FBFAF6;">
     <div style="max-width: 1280px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px;">
       <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px;">
@@ -395,7 +375,8 @@ html{-webkit-text-size-adjust:100%}
     </div>
   </section>
 
-  <!-- FAQ -->
+  <div style="background: #FBFAF6; color: #1B2533;">
+<!-- FAQ -->
   <section style="max-width: 880px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 32px;">
     <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 48px);">Časté otázky</h2>
     <div style="display: flex; flex-direction: column;">
@@ -408,7 +389,8 @@ html{-webkit-text-size-adjust:100%}
     </div>
   </section>
 
-  <!-- FOOTER -->
+  </div>
+<!-- FOOTER -->
   <footer style="background: #1B2533; color: #FBFAF6;">
     <div style="max-width: 1280px; margin: 0 auto; padding: 72px 32px 40px; display: flex; flex-direction: column; gap: 48px;">
       <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; align-items: flex-end;">
@@ -420,7 +402,7 @@ html{-webkit-text-size-adjust:100%}
           <a href="#poptavka" style="color: #FBFAF6;">[TELEFON]</a>
         </div>
       </div>
-      <nav aria-label="Patička" style="display: flex; flex-wrap: wrap; gap: 14px 28px; font-size: 15px; font-weight: 500; padding: 0; max-width: none; margin: 0;"><a href="#koncepty" style="color: #FBFAF6; text-decoration: none;">Koncepty</a><a href="#stanice" style="color: #FBFAF6; text-decoration: none;">Živá stanice</a><a href="#jak" style="color: #FBFAF6; text-decoration: none;">Jak to funguje</a><a href="koncepty.html" style="color: #FBFAF6; text-decoration: none;">Ceník</a><a href="#adela" style="color: #FBFAF6; text-decoration: none;">O mně</a><a href="#spoluprace" style="color: #FBFAF6; text-decoration: none;">Školy a značky</a><a href="#ke-stazeni" style="color: #FBFAF6; text-decoration: none;">Ke stažení</a><a href="#poptavka" style="color: #FBFAF6; text-decoration: none;">Poptávka</a></nav>
+      <nav aria-label="Patička" style="display: flex; flex-wrap: wrap; gap: 14px 28px; font-size: 15px; font-weight: 500; padding: 0; max-width: none; margin: 0;"><a href="#koncepty" style="color: #FBFAF6; text-decoration: none;">Koncepty</a><a href="#stanice" style="color: #FBFAF6; text-decoration: none;">Živá stanice</a><a href="#jak" style="color: #FBFAF6; text-decoration: none;">Jak to funguje</a><a href="#spoluprace" style="color: #FBFAF6; text-decoration: none;">Ceník</a><a href="#adela" style="color: #FBFAF6; text-decoration: none;">O mně</a><a href="#skoly" style="color: #FBFAF6; text-decoration: none;">Školy a značky</a><a href="#ke-stazeni" style="color: #FBFAF6; text-decoration: none;">Ke stažení</a><a href="#poptavka" style="color: #FBFAF6; text-decoration: none;">Poptávka</a></nav>
       <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 13px; color: #B9C0CC; border-top: 1px solid #364254; padding-top: 24px;">
         <span>© 2026 Adéla Teznerová · IČO [IČO]</span>
         <span>Obchodní podmínky · GDPR</span>
@@ -478,6 +460,7 @@ function sendInquiry() {
 class Component extends DCLogic {
   constructor(props) { super(props); this.state = { picked: 'svickova' }; }
   renderVals() {
+    const mbase = 'overflow: hidden; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 12px; ';
     const accent = this.props.accent ?? '#B83A26';
     const mem = [
       { id: 'kolace', photo: 'img/menu-kolace.jpg', label: 'Babiččiny kynuté koláče', title: 'Neděle u babičky', courses: ['Hovězí vývar s játrovými knedlíčky', 'Pečená kachna, zelí, karlovarský knedlík', 'Kynuté koláče s povidly a tvarohem', 'Bylinkový čaj ze zahrady'] },
@@ -500,20 +483,24 @@ class Component extends DCLogic {
       memories,
       picked,
       concepts: [
-        { name: 'Babiččina kuchyně', en: "Grandmother's Kitchen", story: 'České domácí vaření ze vzpomínek, v elegantních soustech.', format: 'Živá stanice · 30-200 hostů', photo: 'img/koncept-babiccina-kuchyne.jpg', alt: 'Domácí buchty' },
-        { name: 'Chuť Prahy', en: 'Taste of Prague', story: 'Česká klasika s příběhem pro zahraniční hosty, kartičky v angličtině.', format: 'Degustační procházka · 20-300', photo: 'img/koncept-chut-prahy.jpg', alt: 'Kváskový chléb' },
-        { name: 'Italské vzpomínky', en: 'Italian Memories', story: 'Bologna: 6hodinové ragù, těstoviny válené před hosty.', format: 'Živá stanice · 20-150', photo: 'img/koncept-italske-vzpominky.jpg', alt: 'Tagliatelle s ragù' },
-        { name: 'Stůl dlouhověkosti', en: 'Longevity Table', story: 'Rostlinné, fermentované, s málo cukru. Pro technologie, farmacii, wellness.', format: 'Jídla v miskách + bar · 15-150', photo: 'img/koncept-stul-dlouhovekosti.jpg', alt: 'Miska se zeleninou a luštěninami' },
-        { name: 'Sladká kuchyně', en: 'Sweet Kitchen', story: 'Koláče, buchty, ovocné knedlíky podle sezóny.', format: 'Dezertní stůl · 20-300', photo: 'img/koncept-sladka-kuchyne.jpg', alt: 'Ovocné koláčky' }
+        { name: "Babiččina kuchyně (Grandmother's Kitchen)", story: 'České domácí vaření ze vzpomínek, v elegantních soustech.', format: 'Živá stanice · 30-200 hostů', photo: 'img/koncept-babiccina-kuchyne.jpg' },
+        { name: 'Chuť Prahy (Taste of Prague)', story: 'Česká klasika s příběhem pro zahraniční hosty, kartičky v angličtině.', format: 'Degustační procházka · 20-300', photo: 'img/koncept-chut-prahy.jpg' },
+        { name: 'Italské vzpomínky (Italian Memories)', story: 'Bologna doma: 6hodinové ragù, těstoviny válené před hosty.', format: 'Živá stanice · 20-150', photo: 'img/koncept-italske-vzpominky.jpg' },
+        { name: 'Stůl dlouhověkosti (Longevity Table)', story: 'Rostlinné, fermentované, s málo cukru. Pro tech, pharma, wellness.', format: 'Jídla v miskách + bar · 15-150', photo: 'img/koncept-stul-dlouhovekosti.jpg' },
+        { name: 'Sladká kuchyně (Sweet Kitchen)', story: 'Koláče, buchty, ovocné knedlíky podle sezóny.', format: 'Dezertní stůl · 20-300', photo: 'img/koncept-sladka-kuchyne.jpg' },
+        { name: 'Středomořský stůl (Mediterranean Table)', story: 'Focaccia z pece, pečená zelenina, grilovaný halloumi, citronový koláč.', format: 'Léto · zahradní slavnosti', photo: 'img/koncept-stredomorsky-stul.jpg' },
+        { name: 'Levantský stůl (Levant Table)', story: 'Tři hummusy, pečený falafel, pita z pece, baklava.', format: 'Celý rok · mezinárodní týmy', photo: 'img/koncept-levantsky-stul.jpg' },
+        { name: 'Umami a fermentace (Umami & Ferment)', story: 'Miso vývar, onigiri, nakládaná zelenina, matcha cheesecake.', format: 'Jaro · tech a wellness dny', photo: 'img/koncept-umami-a-fermentace.jpg' },
+        { name: 'Vídeňská kavárna (Viennese Café)', story: 'Jablečný štrudl, sachr, mini řízek, guláš na malém talíři.', format: 'Zima · Advent a plesy', photo: 'img/koncept-videnska-kavarna.jpg' },
+        { name: 'Severský stůl (Nordic Table)', story: 'Žitný chléb, marinovaný pstruh, kořenová zelenina, skořicoví šneci.', format: 'Zima · udržitelné firmy', photo: 'img/koncept-seversky-stul.jpg' },
+        { name: 'Pouliční jídla světa (World Street Food)', story: 'Bao, tacos, arepas a langoš s česnekem jako český twist.', format: 'Celý rok · týmové večírky', photo: 'img/koncept-poulicni-jidla-sveta.jpg' },
+        { name: 'Francouzská pekárna (French Bakery)', story: 'Croissanty, quiche, tarte tatin, madlenky.', format: 'Ráno · konference a snídaně', photo: 'img/koncept-francouzska-pekarna.jpg' }
       ],
-      world: [
-        { name: 'Středomořský stůl', photo: 'img/koncept-stredomorsky-stul.jpg', en: 'Mediterranean Table', dishes: 'Focaccia z pece, pečená zelenina, grilovaný halloumi, citronový koláč', when: 'Léto · zahradní slavnosti' },
-        { name: 'Levantský stůl', photo: 'img/koncept-levantsky-stul.jpg', en: 'Levant Table', dishes: 'Tři hummusy, pečený falafel, pita z pece, baklava', when: 'Celý rok · mezinárodní týmy' },
-        { name: 'Umami a fermentace', photo: 'img/koncept-umami-a-fermentace.jpg', en: 'Umami & Ferment', dishes: 'Miso vývar, onigiri, nakládaná zelenina, matcha cheesecake', when: 'Jaro · tech a wellness dny' },
-        { name: 'Vídeňská kavárna', photo: 'img/koncept-videnska-kavarna.jpg', en: 'Viennese Café', dishes: 'Jablečný štrudl, sachr, mini řízek, guláš s knedlíkem', when: 'Zima · Advent a plesy' },
-        { name: 'Severský stůl', photo: 'img/koncept-seversky-stul.jpg', en: 'Nordic Table', dishes: 'Žitný chléb, marinovaný pstruh, kořenová zelenina, skořicoví šneci', when: 'Zima · udržitelné firmy' },
-        { name: 'Pouliční jídla světa', photo: 'img/koncept-poulicni-jidla-sveta.jpg', en: 'World Street Food', dishes: 'Bao, tacos, arepas a langoš s česnekem jako český twist', when: 'Celý rok · týmové večírky' },
-        { name: 'Francouzská pekárna', photo: 'img/koncept-francouzska-pekarna.jpg', en: 'French Bakery', dishes: 'Croissanty, quiche, tarte tatin, madlenky', when: 'Ráno · konference a snídaně' }
+      models: [
+        { tag: 'Jedna akce', title: 'Živá stanice', photo: 'img/stanice-bramboraky.jpg', body: 'Vedu stanici na vaší akci: menu, brief pro váš tým, až 4 hodiny, až 100 hostů.', price: '12 000 Kč / akce', cardStyle: mbase + 'background: #FFFFFF; border: 1px solid #D8D1C2;' },
+        { tag: 'Bez mé účasti', title: 'Licence menu', photo: 'img/licence-tagliatelle.jpg', body: 'Sezónní menu 8-12 jídel, receptury, ochutnávka a zaškolení vašich kuchařů.', price: '30 000 Kč + 35 Kč / host', cardStyle: mbase + 'background: #FFFFFF; border: 1px solid #D8D1C2;' },
+        { tag: 'Ke konceptu', title: 'Marketing', photo: 'img/marketing-hoste.jpg', body: 'Mailing, 8 příspěvků, prodejní kit a report na jednu sezónu.', price: '25 000 Kč / sezóna', cardStyle: mbase + 'background: #FFFFFF; border: 1px solid #D8D1C2;' },
+        { tag: 'Nejvýhodnější', title: 'Roční partnerství', photo: 'img/partnerstvi-sezona.jpg', body: '4 sezónní menu, 8 akcí se stanicí, kompletní marketing a exkluzivita konceptu v Praze.', price: '300 000 Kč / rok', cardStyle: mbase + 'background: #FFFFFF; border: 2px solid #B83A26;' }
       ],
       season: [
         { dish: 'Dýňový krém s pečenými semínky', note: 'hokkaido, máslo, zakysaná smetana' },
