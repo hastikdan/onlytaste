@@ -35,15 +35,13 @@ a{color:#F1D27A}a:hover{color:#FFFFFF}
         <a href="#spoluprace" style="border: 1.5px solid #FBFAF6; color: #FBFAF6; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 600; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center;">Ceník spolupráce</a>
       </div>
       <div style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; color: #B9C0CC; padding-top: 8px; border-top: 1px solid #364254;">
-        <span><strong style="color: #FBFAF6;">5</strong> konceptů</span>
+        <span><strong style="color: #FBFAF6;">12</strong> konceptů</span>
         <span><strong style="color: #FBFAF6;">4</strong> sezónní menu ročně</span>
         <span><strong style="color: #FBFAF6;">15 let</strong> marketingu</span>
         <span>Jen pár akcí měsíčně</span>
       </div>
     </div>
-    <div style="background: #2A3647; border-radius: 4px; min-height: 520px; display: flex; align-items: flex-end; padding: 20px; box-sizing: border-box;">
-      <span style="font-size: 12px; color: #B9C0CC;">FOTO · Adéla u živé stanice na akci, hosté kolem</span>
-    </div>
+    <img src="img/akce-stul.jpg" alt="Večeře pro hosty na firemní akci" style="display: block; width: 100%; height: 100%; min-height: 520px; object-fit: cover; border-radius: 4px;">
   </section>
 
   <!-- CHEF x MARKETER -->
@@ -85,12 +83,13 @@ a{color:#F1D27A}a:hover{color:#FFFFFF}
   <!-- CONCEPTS -->
   <section id="koncepty" style="max-width: 1280px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px;">
     <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px;">
-      <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); letter-spacing: -0.02em;">Pět konceptů do vaší nabídky</h2>
+      <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); letter-spacing: -0.02em;">12 konceptů do vaší nabídky</h2>
       <p style="margin: 0; max-width: 440px; font-size: 17px; line-height: 1.6; color: #D3D8E0;">Každý se čtyřmi sezónními menu, veganskou a bezlepkovou variantou, kartičkami CZ/EN a fotkami pro váš sales.</p>
     </div>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
-      <sc-for list="{{concepts}}" as="c" hint-placeholder-count="5">
-        <article style="border: 1px solid #364254; border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 12px; background: #222E3F;">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;">
+      <sc-for list="{{concepts}}" as="c" hint-placeholder-count="12">
+        <article style="border: 1px solid #364254; border-radius: 6px; padding: 24px; display: flex; flex-direction: column; gap: 12px; background: #222E3F; overflow: hidden;">
+          <img src="{{c.photo}}" alt="{{c.name}}" style="display: block; width: calc(100% + 48px); margin: -24px -24px 4px; height: 170px; object-fit: cover;">
           <h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 24px; color: #FBFAF6;">{{c.name}}</h3>
           <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #D3D8E0; flex-grow: 1;">{{c.story}}</p>
           <span style="font-size: 13px; color: #F1D27A; font-weight: 600;">{{c.format}}</span>
@@ -123,7 +122,7 @@ a{color:#F1D27A}a:hover{color:#FFFFFF}
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px;">
         <sc-for list="{{models}}" as="m" hint-placeholder-count="4">
           <article style="{{m.cardStyle}}">
-            <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #B83A26;">{{m.tag}}</span>
+            <img src="{{m.photo}}" alt="{{m.title}}" style="display: block; width: calc(100% + 56px); margin: -28px -28px 4px; height: 170px; object-fit: cover;"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #B83A26;">{{m.tag}}</span>
             <h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 26px;">{{m.title}}</h3>
             <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3A4352; flex-grow: 1;">{{m.body}}</p>
             <div style="padding-top: 14px; border-top: 1px solid #E3DED3; font-size: 15px;"><strong>{{m.price}}</strong></div>
@@ -203,20 +202,27 @@ function sendInquiry() {
 
 class Component extends DCLogic {
   renderVals() {
-    const base = 'border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 12px; ';
+    const base = 'overflow: hidden; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 12px; ';
     return {
       concepts: [
-        { name: 'Babiččina kuchyně (Grandmother\'s Kitchen)', story: 'České domácí vaření ze vzpomínek, v elegantních soustech.', format: 'Živá stanice · 30-200 hostů' },
-        { name: 'Chuť Prahy (Taste of Prague)', story: 'Česká klasika s příběhem pro zahraniční hosty, kartičky v angličtině.', format: 'Degustační procházka · 20-300' },
-        { name: 'Italské vzpomínky (Italian Memories)', story: 'Bologna doma: 6hodinové ragù, těstoviny válené před hosty.', format: 'Živá stanice · 20-150' },
-        { name: 'Stůl dlouhověkosti (Longevity Table)', story: 'Rostlinné, fermentované, s málo cukru. Pro tech, pharma, wellness.', format: 'Bowl food + bar · 15-150' },
-        { name: 'Sladká kuchyně (Sweet Kitchen)', story: 'Koláče, buchty, ovocné knedlíky podle sezóny.', format: 'Dezertní stůl · 20-300' }
+        { name: "Babiččina kuchyně (Grandmother's Kitchen)", story: 'České domácí vaření ze vzpomínek, v elegantních soustech.', format: 'Živá stanice · 30-200 hostů', photo: 'img/koncept-babiccina-kuchyne.jpg' },
+        { name: 'Chuť Prahy (Taste of Prague)', story: 'Česká klasika s příběhem pro zahraniční hosty, kartičky v angličtině.', format: 'Degustační procházka · 20-300', photo: 'img/koncept-chut-prahy.jpg' },
+        { name: 'Italské vzpomínky (Italian Memories)', story: 'Bologna doma: 6hodinové ragù, těstoviny válené před hosty.', format: 'Živá stanice · 20-150', photo: 'img/koncept-italske-vzpominky.jpg' },
+        { name: 'Stůl dlouhověkosti (Longevity Table)', story: 'Rostlinné, fermentované, s málo cukru. Pro tech, pharma, wellness.', format: 'Jídla v miskách + bar · 15-150', photo: 'img/koncept-stul-dlouhovekosti.jpg' },
+        { name: 'Sladká kuchyně (Sweet Kitchen)', story: 'Koláče, buchty, ovocné knedlíky podle sezóny.', format: 'Dezertní stůl · 20-300', photo: 'img/koncept-sladka-kuchyne.jpg' },
+        { name: 'Středomořský stůl (Mediterranean Table)', story: 'Focaccia z pece, pečená zelenina, grilovaný halloumi, citronový koláč.', format: 'Léto · zahradní slavnosti', photo: 'img/koncept-stredomorsky-stul.jpg' },
+        { name: 'Levantský stůl (Levant Table)', story: 'Tři hummusy, pečený falafel, pita z pece, baklava.', format: 'Celý rok · mezinárodní týmy', photo: 'img/koncept-levantsky-stul.jpg' },
+        { name: 'Umami a fermentace (Umami & Ferment)', story: 'Miso vývar, onigiri, nakládaná zelenina, matcha cheesecake.', format: 'Jaro · tech a wellness dny', photo: 'img/koncept-umami-a-fermentace.jpg' },
+        { name: 'Vídeňská kavárna (Viennese Café)', story: 'Jablečný štrudl, sachr, mini řízek, guláš na malém talíři.', format: 'Zima · Advent a plesy', photo: 'img/koncept-videnska-kavarna.jpg' },
+        { name: 'Severský stůl (Nordic Table)', story: 'Žitný chléb, marinovaný pstruh, kořenová zelenina, skořicoví šneci.', format: 'Zima · udržitelné firmy', photo: 'img/koncept-seversky-stul.jpg' },
+        { name: 'Pouliční jídla světa (World Street Food)', story: 'Bao, tacos, arepas a langoš s česnekem jako český twist.', format: 'Celý rok · týmové večírky', photo: 'img/koncept-poulicni-jidla-sveta.jpg' },
+        { name: 'Francouzská pekárna (French Bakery)', story: 'Croissanty, quiche, tarte tatin, madlenky.', format: 'Ráno · konference a snídaně', photo: 'img/koncept-francouzska-pekarna.jpg' }
       ],
       models: [
-        { tag: 'Jedna akce', title: 'Živá stanice', body: 'Vedu stanici na vaší akci: menu, brief pro váš tým, až 4 hodiny, až 100 hostů.', price: '12 000 Kč / akce', cardStyle: base + 'background: #FFFFFF; border: 1px solid #D8D1C2;' },
-        { tag: 'Bez mé účasti', title: 'Licence menu', body: 'Sezónní menu 8-12 jídel, receptury, ochutnávka a zaškolení vašich kuchařů.', price: '30 000 Kč + 35 Kč / host', cardStyle: base + 'background: #FFFFFF; border: 1px solid #D8D1C2;' },
-        { tag: 'Ke konceptu', title: 'Marketing', body: 'Mailing, 8 příspěvků, prodejní kit a report na jednu sezónu.', price: '25 000 Kč / sezóna', cardStyle: base + 'background: #FFFFFF; border: 1px solid #D8D1C2;' },
-        { tag: 'Nejvýhodnější', title: 'Roční partnerství', body: '4 sezónní menu, 8 akcí se stanicí, kompletní marketing a exkluzivita konceptu v Praze.', price: '300 000 Kč / rok', cardStyle: base + 'background: #FFFFFF; border: 2px solid #B83A26;' }
+        { tag: 'Jedna akce', title: 'Živá stanice', photo: 'img/stanice-bramboraky.jpg', body: 'Vedu stanici na vaší akci: menu, brief pro váš tým, až 4 hodiny, až 100 hostů.', price: '12 000 Kč / akce', cardStyle: base + 'background: #FFFFFF; border: 1px solid #D8D1C2;' },
+        { tag: 'Bez mé účasti', title: 'Licence menu', photo: 'img/licence-tagliatelle.jpg', body: 'Sezónní menu 8-12 jídel, receptury, ochutnávka a zaškolení vašich kuchařů.', price: '30 000 Kč + 35 Kč / host', cardStyle: base + 'background: #FFFFFF; border: 1px solid #D8D1C2;' },
+        { tag: 'Ke konceptu', title: 'Marketing', photo: 'img/marketing-hoste.jpg', body: 'Mailing, 8 příspěvků, prodejní kit a report na jednu sezónu.', price: '25 000 Kč / sezóna', cardStyle: base + 'background: #FFFFFF; border: 1px solid #D8D1C2;' },
+        { tag: 'Nejvýhodnější', title: 'Roční partnerství', photo: 'img/partnerstvi-sezona.jpg', body: '4 sezónní menu, 8 akcí se stanicí, kompletní marketing a exkluzivita konceptu v Praze.', price: '300 000 Kč / rok', cardStyle: base + 'background: #FFFFFF; border: 2px solid #B83A26;' }
       ]
     };
   }

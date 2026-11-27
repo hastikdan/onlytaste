@@ -41,7 +41,7 @@ a{color:#B83A26}a:hover{color:#8E2A1A}
         <a href="koncepty.html" style="border: 1.5px solid #1B2533; color: #1B2533; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 600; font-size: 16px; min-height: 52px; box-sizing: border-box; display: inline-flex; align-items: center;">Koncepty a ceník</a>
       </div>
       <div style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 14px; color: #5A6272; padding-top: 8px; border-top: 1px solid #E3DED3;">
-        <span><strong style="color: #1B2533;">5</strong> konceptů</span>
+        <span><strong style="color: #1B2533;">12</strong> konceptů</span>
         <span><strong style="color: #1B2533;">4</strong> sezónní menu ročně</span>
         <span><strong style="color: #1B2533;">15 let</strong> marketingu</span>
         <span>jen pár akcí měsíčně</span>
@@ -139,7 +139,7 @@ a{color:#B83A26}a:hover{color:#8E2A1A}
         </div>
       </div>
       <div style="background: #FBFAF6; color: #1B2533; border-radius: 6px; padding: 40px; display: flex; flex-direction: column; gap: 20px;">
-        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}};">Menu pro akci</span>
+        <img src="{{picked.photo}}" alt="{{picked.title}}" style="display: block; width: calc(100% + 80px); margin: -40px -40px 4px; height: 220px; object-fit: cover; border-radius: 6px 6px 0 0;"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}};">Menu pro akci</span>
         <h3 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 36px; line-height: 1.1;">{{picked.title}}</h3>
         <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column;">
           <sc-for list="{{picked.courses}}" as="c" hint-placeholder-count="4">
@@ -161,6 +161,7 @@ a{color:#B83A26}a:hover{color:#8E2A1A}
       <h2 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); line-height: 1.04; letter-spacing: -0.02em;">Jedno místo na rautu, <span style="font-style: italic;">kde se jídlo děje před očima.</span></h2>
       <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3A4352;">Pult na vaší akci, u kterého před hosty dokončuji a servíruji jedno až dvě jídla z konceptu: válím těstoviny, smažím bramboráky, vařím ovocné knedlíky. A ke každému jídlu přidám příběh. Zbytek rautu běží pod vaším vedením.</p>
       <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #5A6272;">Až 4 hodiny, až 100 hostů. 12 000 Kč za akci.</p>
+      <img src="img/stanice-bramboraky.jpg" alt="Bramboráky smažené na živé stanici" style="display: block; width: 100%; height: 320px; object-fit: cover; border-radius: 6px; margin-top: 8px;">
     </div>
     <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 1px solid #D8D1C2; border-radius: 6px; overflow: hidden; background: #FFFFFF;">
       <div style="padding: 28px; display: flex; flex-direction: column; gap: 14px; border-right: 1px solid #D8D1C2;">
@@ -448,12 +449,12 @@ class Component extends DCLogic {
   renderVals() {
     const accent = this.props.accent ?? '#B83A26';
     const mem = [
-      { id: 'kolace', label: 'Babiččiny kynuté koláče', title: 'Neděle u babičky', courses: ['Hovězí vývar s játrovými knedlíčky', 'Pečená kachna, zelí, karlovarský knedlík', 'Kynuté koláče s povidly a tvarohem', 'Bylinkový čaj ze zahrady'] },
-      { id: 'bramboraky', label: 'Bramboráky od táty', title: 'Táta u plotny', courses: ['Kyselo s houbami', 'Bramboráky s majoránkou a česnekem (stanice)', 'Uzené maso, křen, nakládaná okurka', 'Lívance s borůvkami'] },
-      { id: 'svickova', label: 'Svíčková jako od mámy', title: 'Mámina svíčková', courses: ['Domácí paštika, brusinky, kvásek', 'Svíčková na smetaně, houskový knedlík', 'Šlehačka, brusinky, citron', 'Bábovka k pozdní kávě'] },
-      { id: 'bologna', label: 'Boloňská z Bologne', title: 'Večer v Bologni', courses: ['Mortadella, parmazán, focaccia', 'Tagliatelle al ragù - válené před hosty', 'Cotoletta alla bolognese', 'Tiramisu z mascarpone'] },
-      { id: 'leto', label: 'České léto na talíři', title: 'České léto', courses: ['Studená okurková polévka s koprem', 'Pstruh na másle, nové brambory', 'Rajčata ze zahrady, cibule, olej', 'Ovocné knedlíky (stanice)'] },
-      { id: 'longevity', label: 'Fusion pro longevity', title: 'Longevity fusion', courses: ['Miso vývar, shiitake, řasa', 'Losos, fermentovaná zelenina, pohanka', 'Luštěninový hummus, zelené bylinky', 'Hořká čokoláda, ořechy, bobule'] }
+      { id: 'kolace', photo: 'img/menu-kolace.jpg', label: 'Babiččiny kynuté koláče', title: 'Neděle u babičky', courses: ['Hovězí vývar s játrovými knedlíčky', 'Pečená kachna, zelí, karlovarský knedlík', 'Kynuté koláče s povidly a tvarohem', 'Bylinkový čaj ze zahrady'] },
+      { id: 'bramboraky', photo: 'img/menu-bramboraky.jpg', label: 'Bramboráky od táty', title: 'Táta u plotny', courses: ['Kyselo s houbami', 'Bramboráky s majoránkou a česnekem (stanice)', 'Uzené maso, křen, nakládaná okurka', 'Lívance s borůvkami'] },
+      { id: 'svickova', photo: 'img/menu-svickova.jpg', label: 'Svíčková jako od mámy', title: 'Mámina svíčková', courses: ['Domácí paštika, brusinky, kvásek', 'Svíčková na smetaně, houskový knedlík', 'Šlehačka, brusinky, citron', 'Bábovka k pozdní kávě'] },
+      { id: 'bologna', photo: 'img/menu-bologna.jpg', label: 'Boloňská z Bologne', title: 'Večer v Bologni', courses: ['Mortadella, parmazán, focaccia', 'Tagliatelle al ragù - válené před hosty', 'Cotoletta alla bolognese', 'Tiramisu z mascarpone'] },
+      { id: 'leto', photo: 'img/menu-leto.jpg', label: 'České léto na talíři', title: 'České léto', courses: ['Studená okurková polévka s koprem', 'Pstruh na másle, nové brambory', 'Rajčata ze zahrady, cibule, olej', 'Ovocné knedlíky (stanice)'] },
+      { id: 'longevity', photo: 'img/menu-longevity.jpg', label: 'Fusion pro longevity', title: 'Longevity fusion', courses: ['Miso vývar, shiitake, řasa', 'Losos, fermentovaná zelenina, pohanka', 'Luštěninový hummus, zelené bylinky', 'Hořká čokoláda, ořechy, bobule'] }
     ];
     const cur = mem.find((m) => m.id === this.state.picked) || mem[2];
     const base = 'min-height: 44px; padding: 10px 18px; border-radius: 999px; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; ';
@@ -462,7 +463,7 @@ class Component extends DCLogic {
       pick: () => this.setState({ picked: m.id }),
       chipStyle: base + (m.id === cur.id ? 'background: #F1D27A; color: #1B2533; border: 1.5px solid #F1D27A;' : 'background: transparent; color: #FBFAF6; border: 1.5px solid #5B6678;')
     }));
-    const picked = { title: cur.title, courses: cur.courses.map((d, i) => ({ n: ['I', 'II', 'III', 'IV'][i], dish: d })) };
+    const picked = { photo: cur.photo, title: cur.title, courses: cur.courses.map((d, i) => ({ n: ['I', 'II', 'III', 'IV'][i], dish: d })) };
     return {
       accent,
       memories,
@@ -476,9 +477,9 @@ class Component extends DCLogic {
       ],
       world: [
         { name: 'Středomořský stůl', photo: 'img/koncept-stredomorsky-stul.jpg', en: 'Mediterranean Table', dishes: 'Focaccia z pece, pečená zelenina, grilovaný halloumi, citronový koláč', when: 'Léto · zahradní slavnosti' },
-        { name: 'Levantský stůl', photo: 'img/koncept-levantsky-stul.jpg', en: 'Levant Table', dishes: 'Tři hummusy, pečený falafel, pita z pece, shawarma, baklava', when: 'Celý rok · mezinárodní týmy' },
-        { name: 'Umami a fermentace', photo: 'img/koncept-umami-a-fermentace.jpg', en: 'Umami & Ferment', dishes: 'Miso vývar, onigiri, nakládaná zelenina, losos teriyaki', when: 'Jaro · tech a wellness dny' },
-        { name: 'Vídeňská kavárna', photo: 'img/koncept-videnska-kavarna.jpg', en: 'Viennese Café', dishes: 'Jablečný štrudl, sachr dort, mini řízek, guláš na malém talíři', when: 'Zima · Advent a plesy' },
+        { name: 'Levantský stůl', photo: 'img/koncept-levantsky-stul.jpg', en: 'Levant Table', dishes: 'Tři hummusy, pečený falafel, pita z pece, baklava', when: 'Celý rok · mezinárodní týmy' },
+        { name: 'Umami a fermentace', photo: 'img/koncept-umami-a-fermentace.jpg', en: 'Umami & Ferment', dishes: 'Miso vývar, onigiri, nakládaná zelenina, matcha cheesecake', when: 'Jaro · tech a wellness dny' },
+        { name: 'Vídeňská kavárna', photo: 'img/koncept-videnska-kavarna.jpg', en: 'Viennese Café', dishes: 'Jablečný štrudl, sachr, mini řízek, guláš s knedlíkem', when: 'Zima · Advent a plesy' },
         { name: 'Severský stůl', photo: 'img/koncept-seversky-stul.jpg', en: 'Nordic Table', dishes: 'Žitný chléb, marinovaný pstruh, kořenová zelenina, skořicoví šneci', when: 'Zima · udržitelné firmy' },
         { name: 'Pouliční jídla světa', photo: 'img/koncept-poulicni-jidla-sveta.jpg', en: 'World Street Food', dishes: 'Bao, tacos, arepas a langoš s česnekem jako český twist', when: 'Celý rok · týmové večírky' },
         { name: 'Francouzská pekárna', photo: 'img/koncept-francouzska-pekarna.jpg', en: 'French Bakery', dishes: 'Croissanty, quiche, tarte tatin, madlenky', when: 'Ráno · konference a snídaně' }
