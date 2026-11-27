@@ -16,10 +16,10 @@ html{-webkit-text-size-adjust:100%}
 @media (max-width: 760px){
   [style*="padding: 96px 32px"],[style*="padding: 104px 32px"],[style*="padding: 88px 32px"],[style*="padding: 72px 32px"]{padding:52px 20px !important}
   [style*="padding: 72px 32px 40px"]{padding:48px 20px 32px !important}
-  nav{padding:14px 20px !important;flex-wrap:nowrap !important;gap:12px !important}
-  nav > a:first-child{font-size:24px !important;flex-shrink:0}
-  nav > div{flex-wrap:nowrap !important;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:18px !important;font-size:14px !important;white-space:nowrap;padding:4px 0}
-  nav > div::-webkit-scrollbar{display:none}
+  header nav{padding:14px 20px !important;flex-wrap:nowrap !important;gap:12px !important}
+  header nav > a:first-child{font-size:24px !important;flex-shrink:0}
+  header nav > div{flex-wrap:nowrap !important;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:18px !important;font-size:14px !important;white-space:nowrap;padding:4px 0}
+  header nav > div::-webkit-scrollbar{display:none}
   header{position:sticky;top:0;z-index:20;background:inherit}
   [style*="repeat(auto-fit, minmax(3"],[style*="repeat(auto-fit, minmax(2"]{grid-template-columns:1fr !important;gap:14px !important}
   [style*="gap: 56px"],[style*="gap: 64px"],[style*="gap: 48px"]{gap:32px !important}
@@ -52,12 +52,9 @@ html{-webkit-text-size-adjust:100%}
       <a href="#top" style="font-family: Fraunces, Georgia, serif; font-size: 28px; font-weight: 600; letter-spacing: -0.02em; color: #1B2533; text-decoration: none;">only<span style="font-style: italic; font-weight: 400; color: {{accent}};"> taste</span></a>
       <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500;">
         <a href="#koncepty" style="color: #1B2533; text-decoration: none;">Koncepty</a>
-        <a href="#stanice" style="color: #1B2533; text-decoration: none;">Živá stanice</a>
         <a href="#jak" style="color: #1B2533; text-decoration: none;">Jak to funguje</a>
         <a href="koncepty.html" style="color: #1B2533; text-decoration: none;">Ceník</a>
         <a href="#adela" style="color: #1B2533; text-decoration: none;">O mně</a>
-        <a href="#ke-stazeni" style="color: #1B2533; text-decoration: none;">Ke stažení</a>
-        <a href="#spoluprace" style="color: #1B2533; text-decoration: none;">Školy a značky</a>
         <a href="#poptavka" style="background: #1B2533; color: #FBFAF6; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: 600; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center;">Domluvit ochutnávku</a>
       </div>
     </nav>
@@ -423,6 +420,7 @@ html{-webkit-text-size-adjust:100%}
           <a href="#poptavka" style="color: #FBFAF6;">[TELEFON]</a>
         </div>
       </div>
+      <nav aria-label="Patička" style="display: flex; flex-wrap: wrap; gap: 14px 28px; font-size: 15px; font-weight: 500; padding: 0; max-width: none; margin: 0;"><a href="#koncepty" style="color: #FBFAF6; text-decoration: none;">Koncepty</a><a href="#stanice" style="color: #FBFAF6; text-decoration: none;">Živá stanice</a><a href="#jak" style="color: #FBFAF6; text-decoration: none;">Jak to funguje</a><a href="koncepty.html" style="color: #FBFAF6; text-decoration: none;">Ceník</a><a href="#adela" style="color: #FBFAF6; text-decoration: none;">O mně</a><a href="#spoluprace" style="color: #FBFAF6; text-decoration: none;">Školy a značky</a><a href="#ke-stazeni" style="color: #FBFAF6; text-decoration: none;">Ke stažení</a><a href="#poptavka" style="color: #FBFAF6; text-decoration: none;">Poptávka</a></nav>
       <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 13px; color: #B9C0CC; border-top: 1px solid #364254; padding-top: 24px;">
         <span>© 2026 Adéla Teznerová · IČO [IČO]</span>
         <span>Obchodní podmínky · GDPR</span>
