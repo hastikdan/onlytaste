@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adéla Teznerová · Only Taste</title>
+<meta name="description" content="Adéla Teznerová, kuchařka. Menu s příběhem a vaření na akcích pro vybrané cateringy a agentury v Praze.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #F6F1E9; --card: #FFFDF9; --ink: #26211C; --soft: #6E655B; --line: #E0D6C8; --accent: #9A4A2E; --olive: #3E4A36; --cream: #F3ECDF; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: Newsreader, Georgia, serif; font-size: 19px; line-height: 1.62; }
+  img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  a { color: inherit; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding-left: 28px; padding-right: 28px; }
+  .label { font-family: 'Work Sans', system-ui, sans-serif; font-size: 13px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin: 0 0 18px; }
+  h1, h2, h3 { font-weight: 300; margin: 0; letter-spacing: -0.01em; }
+  h1 { font-size: clamp(42px, 5.6vw, 70px); line-height: 1.06; }
+  h2 { font-size: clamp(32px, 3.9vw, 48px); line-height: 1.14; }
+  h3 { font-size: 28px; line-height: 1.2; font-weight: 400; }
+  em { font-style: italic; }
+  p { margin: 0 0 1em; }
+  .muted { color: var(--soft); }
+  .btn { display: inline-block; font-family: 'Work Sans', sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 0.02em; text-decoration: none; padding: 15px 26px; border-radius: 999px; background: var(--ink); color: var(--paper); border: 1px solid var(--ink); cursor: pointer; }
+  .btn.ghost { background: transparent; color: var(--ink); }
+  .btn:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+  header { padding: 26px 0; }
+  header .wrap { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+  .name { font-size: 23px; text-decoration: none; }
+  .name span { color: var(--soft); font-style: italic; }
+  nav { display: flex; align-items: center; gap: 28px; font-family: 'Work Sans', sans-serif; font-size: 15px; }
+  nav a { text-decoration: none; color: var(--soft); }
+  nav a:hover { color: var(--ink); }
+  nav a.btn { color: var(--paper); padding: 11px 20px; }
+
+  .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; padding-top: 32px; padding-bottom: 110px; }
+  .hero .photos { display: grid; grid-template-columns: 1.15fr 1fr; gap: 14px; height: 560px; }
+  .hero .photos div { border-radius: 3px; overflow: hidden; }
+  .hero .photos div:last-child { margin-top: 80px; }
+  .hero p.lead { font-size: 22px; line-height: 1.55; margin: 28px 0 34px; max-width: 30em; }
+  .hero .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .note { font-family: 'Work Sans', sans-serif; font-size: 14px; color: var(--soft); margin-top: 22px; }
+
+  section { padding: 110px 0; }
+  .line { border-top: 1px solid var(--line); }
+
+  .letter { display: grid; grid-template-columns: 1fr 1.5fr; gap: 72px; }
+  .letter .sign { font-style: italic; font-size: 24px; margin-top: 8px; }
+
+  .picker { background: var(--cream); }
+  .picker .grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 64px; align-items: start; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+  .chip { font-family: 'Work Sans', sans-serif; font-size: 15px; padding: 11px 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
+  .chip.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .menu-card { background: var(--card); border-radius: 3px; overflow: hidden; box-shadow: 0 1px 0 var(--line); }
+  .menu-card .ph { height: 260px; }
+  .menu-card .body { padding: 30px 34px 34px; }
+  .menu-card ol { list-style: none; padding: 0; margin: 18px 0 0; }
+  .menu-card li { padding: 12px 0; border-top: 1px solid var(--line); display: flex; gap: 16px; }
+  .menu-card li span { font-style: italic; color: var(--accent); min-width: 28px; }
+  .menu-card .story { font-style: italic; color: var(--soft); margin-top: 18px; font-size: 17px; }
+
+  .concept { display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: center; margin-top: 80px; }
+  .concept:nth-of-type(even) .ph { order: 2; }
+  .concept .ph { aspect-ratio: 5 / 4; border-radius: 3px; overflow: hidden; }
+  .concept .for { font-family: 'Work Sans', sans-serif; font-size: 14px; color: var(--soft); margin-top: 18px; }
+  .dish-line { font-style: italic; color: var(--soft); margin-top: 6px; }
+
+  .seasons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 56px; }
+  .season .ph { aspect-ratio: 4 / 5; border-radius: 3px; overflow: hidden; }
+  .season h3 { font-size: 23px; margin-top: 16px; }
+  .season p { font-size: 16px; color: var(--soft); margin-top: 6px; }
+
+  .exclusive { background: var(--olive); color: var(--cream); }
+  .exclusive .label { color: #D9B98C; }
+  .exclusive .grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 72px; }
+  .promise { display: grid; gap: 30px; }
+  .promise div { border-top: 1px solid rgba(243,236,223,0.25); padding-top: 22px; }
+  .promise h3 { font-size: 25px; }
+  .promise p { color: #D8D2C4; margin-top: 8px; }
+
+  .about { display: grid; grid-template-columns: 1fr 1.2fr; gap: 72px; align-items: center; }
+  .about .ph { aspect-ratio: 4 / 5; border-radius: 3px; overflow: hidden; }
+  blockquote { margin: 34px 0 0; padding-left: 22px; border-left: 2px solid var(--accent); font-size: 25px; line-height: 1.45; font-style: italic; }
+
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px; margin-top: 56px; }
+  .steps .n { font-style: italic; color: var(--accent); font-size: 22px; }
+  .steps h3 { font-size: 25px; margin: 6px 0 10px; }
+
+  .contact .grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 72px; }
+  form { background: var(--card); border-radius: 3px; padding: 34px; display: grid; gap: 18px; box-shadow: 0 1px 0 var(--line); }
+  label { font-family: 'Work Sans', sans-serif; font-size: 13px; color: var(--soft); display: grid; gap: 7px; }
+  input, select, textarea { font: inherit; font-size: 17px; padding: 13px 14px; border: 1px solid var(--line); border-radius: 3px; background: var(--paper); color: var(--ink); width: 100%; min-width: 0; }
+  textarea { min-height: 110px; resize: vertical; }
+  .lines { margin-top: 28px; font-size: 21px; line-height: 1.9; }
+  .lines a { text-decoration: none; border-bottom: 1px solid var(--line); }
+
+  footer { padding: 40px 0 56px; border-top: 1px solid var(--line); }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-family: 'Work Sans', sans-serif; font-size: 14px; color: var(--soft); }
+  footer a { color: var(--soft); }
+
+  @media (max-width: 860px) {
+    body { font-size: 18px; }
+    .wrap { padding-left: 22px; padding-right: 22px; }
+    header { padding: 18px 0; }
+    nav { gap: 18px; font-size: 14px; }
+    nav .hide-sm { display: none; }
+    .hero, .letter, .picker .grid, .concept, .exclusive .grid, .about, .contact .grid { grid-template-columns: 1fr; gap: 36px; }
+    .hero { padding-top: 4px; padding-bottom: 72px; }
+    .hero .photos { order: -1; height: 360px; }
+    .hero .photos div:last-child { margin-top: 48px; }
+    .hero p.lead { font-size: 20px; }
+    section { padding: 72px 0; }
+    .concept { margin-top: 56px; }
+    .concept:nth-of-type(even) .ph { order: 0; }
+    .seasons { grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 36px; }
+    .menu-card .ph { height: 200px; }
+    .menu-card .body { padding: 22px; }
+    .steps { grid-template-columns: 1fr; gap: 30px; margin-top: 36px; }
+    blockquote { font-size: 22px; }
+    form { padding: 22px; }
+  }
+  @media (max-width: 440px) {
+    .name span { display: none; }
+    nav a.btn { padding: 10px 16px; }
+    .hero .photos { height: 300px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="name" href="#">Adéla Teznerová <span>· Only Taste</span></a>
+    <nav>
+      <a href="#menu" class="hide-sm">Menu</a>
+      <a href="#spoluprace" class="hide-sm">Spolupráce</a>
+      <a href="#o-mne" class="hide-sm">O mně</a>
+      <a href="#kontakt" class="btn">Ochutnávka</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <p class="label">Kuchařka pro vybrané cateringy a agentury</p>
+      <h1>Jídlo, které hostům připomene <em>domov.</em></h1>
+      <p class="lead">Vařím menu, která mají duši: babiččiny recepty v elegantních soustech, Itálii, jak ji znám z Bologne, a lehká jídla pro ty, kdo hlídají zdraví. Ke každému jídlu přidám příběh, který si hosté odnesou domů.</p>
+      <div class="actions">
+        <a href="#kontakt" class="btn">Domluvit ochutnávku</a>
+        <a href="#menu" class="btn ghost">Prohlédnout menu</a>
+      </div>
+      <p class="note">Spolupracuji jen s několika partnery v Praze, každý koncept dostane jen jeden catering.</p>
+    </div>
+    <div class="photos">
+      <div><img src="../img/ruce-tarte.jpg" alt="Hruškový koláč z Adéliny kuchyně"></div>
+      <div><img src="../img/menu-svickova.jpg" alt="Svíčková v malém"></div>
+    </div>
+  </div>
+
+  <section class="line">
+    <div class="wrap letter">
+      <div>
+        <p class="label">Proč to dělám</p>
+        <h2>Nejlepší jídla jsou ta, ke kterým se váže <em>vzpomínka.</em></h2>
+      </div>
+      <div>
+        <p>Neděle u babičky, kdy celý byt voněl kynutými koláči. Táta u plotny, který smažil bramboráky pro celou rodinu. Večer v Bologni, kdy se ragù vařilo celé odpoledne. Tyhle chvíle si pamatujeme víc než jakýkoli raut.</p>
+        <p>Právě takové chvíle chci přinášet na vaše akce. Hosté nedostanou jen dobré jídlo, ale zážitek, o kterém budou mluvit. A vy nabídku, kterou vaše konkurence nemá.</p>
+        <p class="sign">Adéla</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="picker" id="vzpominky">
+    <div class="wrap grid">
+      <div>
+        <p class="label">Menu ze vzpomínek</p>
+        <h2>Na co si vzpomenou <em>vaši hosté?</em></h2>
+        <p style="margin-top: 22px;" class="muted">Vyberte vzpomínku a podívejte se, jaké menu z ní vznikne. Každé skládám tak, aby se dalo podávat na rautu, u živé stanice i jako večeře.</p>
+        <div class="chips" id="chips"></div>
+      </div>
+      <div class="menu-card">
+        <div class="ph"><img id="m-photo" src="../img/menu-svickova.jpg" alt=""></div>
+        <div class="body">
+          <p class="label" style="margin-bottom: 6px;">Menu pro akci</p>
+          <h3 id="m-title">Mámina svíčková</h3>
+          <ol id="m-list"></ol>
+          <p class="story" id="m-story"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="wrap">
+      <p class="label">Signature menu</p>
+      <h2>Tři kuchyně, ve kterých jsem <em>doma</em></h2>
+
+      <div class="concept">
+        <div class="ph"><img src="../img/koncept-babiccina-kuchyne.jpg" alt="Kynuté buchtičky"></div>
+        <div>
+          <h3>Babiččina kuchyně</h3>
+          <p style="margin-top: 16px;">Jídla z nedělního stolu, jen v menším a elegantnějším. Svíčková v malém, bramboráky smažené před hosty, kulajda s křepelčím vajíčkem a buchtičky se šodó, které chutnají jako u babičky.</p>
+          <p class="for">Pro firemní večírky, Advent a zahraniční hosty, kteří chtějí ochutnat Česko.</p>
+        </div>
+      </div>
+
+      <div class="concept">
+        <div class="ph"><img src="../img/koncept-italske-vzpominky.jpg" alt="Tagliatelle al ragù"></div>
+        <div>
+          <h3>Italské vzpomínky</h3>
+          <p style="margin-top: 16px;">Ragù, které se vaří šest hodin, těstoviny válené přímo před hosty, focaccia s mortadellou a tiramisu ve skleničce. Itálie bez klišé, tak jak se jí v Bologni doma.</p>
+          <p class="for">Pro letní akce, večeře pro klienty a oslavy týmů.</p>
+        </div>
+      </div>
+
+      <div class="concept">
+        <div class="ph"><img src="../img/koncept-stul-dlouhovekosti.jpg" alt="Miska se zeleninou a luštěninami"></div>
+        <div>
+          <h3>Stůl dlouhověkosti</h3>
+          <p style="margin-top: 16px;">Lehká jídla z luštěnin, fermentované zeleniny a ryb, inspirovaná místy, kde lidé žijí nejdéle. Miso vývar, losos s pohankou, tři hummusy a hořká čokoláda s ořechy.</p>
+          <p class="for">Pro konference, wellness dny a firmy, které řeší zdraví svých lidí.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="line">
+    <div class="wrap">
+      <p class="label">Celý rok</p>
+      <h2>Každá sezóna má své <em>menu</em></h2>
+      <p style="margin-top: 20px; max-width: 34em;" class="muted">Čtyřikrát do roka připravím nové menu podle toho, co zrovna roste a co se slaví. Vy tak máte klientům pořád co nabídnout.</p>
+      <div class="seasons">
+        <div class="season"><div class="ph"><img src="../img/menu-kolace.jpg" alt="Zimní menu"></div><h3>Zima</h3><p>Svíčková v malém, kulajda, buchtičky se šodó</p></div>
+        <div class="season"><div class="ph"><img src="../img/menu-leto.jpg" alt="Jarní menu"></div><h3>Jaro</h3><p>Český chřest, tatarák ze pstruha, rebarbora</p></div>
+        <div class="season"><div class="ph"><img src="../img/koncept-sladka-kuchyne.jpg" alt="Letní menu"></div><h3>Léto</h3><p>Ovocné knedlíky, rajčata ze zahrady, bezinka</p></div>
+        <div class="season"><div class="ph"><img src="../img/sezona-podzim.jpg" alt="Podzimní menu"></div><h3>Podzim</h3><p>Dýňový krém, lesní houby, švestkové knedlíky</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="exclusive" id="spoluprace">
+    <div class="wrap grid">
+      <div>
+        <p class="label">Spolupráce</p>
+        <h2>Pracuji jen s několika partnery. <em>Záměrně.</em></h2>
+        <p style="margin-top: 24px; color: #D8D2C4;">Nechci být dalším dodavatelem na seznamu. Chci, aby vaše nabídka byla jedinečná, a to jde jen tehdy, když ji nemá každý.</p>
+        <a href="#kontakt" class="btn" style="margin-top: 14px; background: var(--cream); color: var(--ink); border-color: var(--cream);">Zjistit, jestli je místo volné</a>
+      </div>
+      <div class="promise">
+        <div><h3>Jeden koncept, jeden partner</h3><p>Každé menu nabízím v Praze jen jednomu cateringu nebo agentuře. Vaši konkurenti ho mít nebudou.</p></div>
+        <div><h3>Pár akcí měsíčně</h3><p>Beru jen tolik akcí, abych u každé mohla být osobně a věnovat se jí naplno.</p></div>
+        <div><h3>Jídlo i příběh</h3><p>Ke každému menu dostanete texty, fotky a podklady, se kterými ho můžete nabízet svým klientům. Patnáct let jsem pracovala v marketingu, takže vím, co prodává.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="o-mne">
+    <div class="wrap about">
+      <div class="ph"><img src="../img/o-mne-adela.jpg" alt="Adéla Teznerová"></div>
+      <div>
+        <p class="label">O mně</p>
+        <h2>Myslím, vařím, <em>tedy jsem.</em></h2>
+        <p style="margin-top: 26px;">Vaření mě provází odjakživa a nejvíc mě baví jídla, ke kterým se váže vzpomínka. Nevařím podle tabulek, vařím tak, aby si lidé jídlo pamatovali ještě dlouho po akci.</p>
+        <p>Patnáct let jsem pracovala v marketingu. Proto vím, že dobré jídlo potřebuje i dobrý příběh, a umím ho vašim klientům předat.</p>
+        <blockquote>„Miluju, když kuchyň voní borůvkovým koláčem a když ještě týden cítím bramboráky v obýváku.“</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="line">
+    <div class="wrap">
+      <p class="label">Jak začneme</p>
+      <h2>Od první ochutnávky k <em>první akci</em></h2>
+      <div class="steps">
+        <div><div class="n">I.</div><h3>Ochutnávka u vás</h3><p class="muted">Přijedu k vám do kuchyně a uvařím šest jídel z menu, které vás zaujalo. Nezávazně a zdarma.</p></div>
+        <div><div class="n">II.</div><h3>Menu na míru</h3><p class="muted">Upravíme ho pro vaše hosty a vaši kuchyni. Dostanete receptury, kalkulace i podklady pro klienty.</p></div>
+        <div><div class="n">III.</div><h3>První akce</h3><p class="muted">Vařím na ní osobně, u živé stanice, s příběhem ke každému jídlu. Po akci vám pošlu fotky.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt" class="contact line">
+    <div class="wrap grid">
+      <div>
+        <p class="label">Kontakt</p>
+        <h2>Pojďme si spolu <em>něco uvařit.</em></h2>
+        <p style="margin-top: 22px;" class="muted">Napište mi, co chystáte. Ozvu se obvykle do dvou dnů a domluvíme si ochutnávku. Ceník posílám osobně, podle toho, co budete potřebovat.</p>
+        <div class="lines">
+          <a href="#">[E-MAIL]</a><br>
+          <a href="#">[TELEFON]</a><br>
+          <a href="https://www.linkedin.com/in/adela-teznerova/">LinkedIn</a>
+        </div>
+      </div>
+      <form onsubmit="return send(event)">
+        <label>Jméno<input id="f-jmeno" required></label>
+        <label>Catering nebo agentura<input id="f-firma"></label>
+        <label>Co vás zajímá
+          <select id="f-co"><option>Ochutnávka</option><option>Akce se živou stanicí</option><option>Menu pro náš catering</option><option>Něco jiného</option></select>
+        </label>
+        <label>Zpráva<textarea id="f-zprava" placeholder="Jaká akce, kdy, pro kolik hostů..."></textarea></label>
+        <label>E-mail nebo telefon<input id="f-kontakt" required></label>
+        <button class="btn" type="submit" style="justify-self: start;">Odeslat</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Adéla Teznerová · Only Taste · IČO [IČO]</span>
+    <span><a href="../files/Only-Taste-katalog-konceptu.pdf">Katalog menu (PDF)</a> · <a href="../files/Only-Taste-profil.pdf">Profil (PDF)</a></span>
+  </div>
+</footer>
+
+<script>
+  // E-mail, na který chodí zprávy z formuláře (doplnit):
+  const INQUIRY_EMAIL = '';
+  const MEM = [
+    { id: 'kolace', label: 'Neděle u babičky', title: 'Neděle u babičky', photo: '../img/menu-kolace.jpg', courses: ['Hovězí vývar s játrovými knedlíčky', 'Guláš s houskovým knedlíkem', 'Kynuté koláče s povidly a tvarohem', 'Bylinkový čaj ze zahrady'], story: 'Celý byt voní kynutým těstem a na stole se chladí plech koláčů.' },
+    { id: 'bramboraky', label: 'Táta u plotny', title: 'Táta u plotny', photo: '../img/menu-bramboraky.jpg', courses: ['Kyselo s houbami', 'Bramboráky s majoránkou a česnekem, smažené před hosty', 'Uzené maso, křen, nakládaná okurka', 'Lívance s borůvkami'], story: 'Prskající pánev, majoránka a česnek, a všichni stojí kolem plotny.' },
+    { id: 'svickova', label: 'Mámina svíčková', title: 'Mámina svíčková', photo: '../img/menu-svickova.jpg', courses: ['Domácí paštika, brusinky, kvásek', 'Svíčková na smetaně, houskový knedlík', 'Šlehačka, brusinky, citron', 'Bábovka k odpolední kávě'], story: 'Sváteční oběd, na který se čekalo celý týden.' },
+    { id: 'bologna', label: 'Večer v Bologni', title: 'Večer v Bologni', photo: '../img/menu-bologna.jpg', courses: ['Mortadella, parmazán, focaccia', 'Tagliatelle al ragù, válené před hosty', 'Cotoletta alla bolognese', 'Tiramisu z mascarpone'], story: 'Dlouhý stůl, ragù, které se vaří celé odpoledne, a nikdo nespěchá.' },
+    { id: 'leto', label: 'České léto', title: 'České léto', photo: '../img/menu-leto.jpg', courses: ['Studená okurková polévka s koprem', 'Pstruh na másle, nové brambory', 'Rajčata ze zahrady, cibule, olej', 'Ovocné knedlíky ze stanice'], story: 'Prázdniny na chalupě, ryba z řeky a rajčata ještě teplá od slunce.' },
+    { id: 'longevity', label: 'Stůl dlouhověkosti', title: 'Stůl dlouhověkosti', photo: '../img/menu-longevity.jpg', courses: ['Miso vývar, shiitake, řasa', 'Losos, fermentovaná zelenina, pohanka', 'Luštěninový hummus, zelené bylinky', 'Hořká čokoláda, ořechy, bobule'], story: 'Jídlo, po kterém je člověku lehko a dobře.' }
+  ];
+  const ROMAN = ['I.', 'II.', 'III.', 'IV.'];
+  const chips = document.getElementById('chips');
+  function pick(id) {
+    const m = MEM.find(x => x.id === id);
+    document.getElementById('m-photo').src = m.photo;
+    document.getElementById('m-photo').alt = m.title;
+    document.getElementById('m-title').textContent = m.title;
+    document.getElementById('m-story').textContent = m.story;
+    document.getElementById('m-list').innerHTML = m.courses.map((c, i) => '<li><span>' + ROMAN[i] + '</span>' + c + '</li>').join('');
+    chips.querySelectorAll('.chip').forEach(b => b.classList.toggle('on', b.dataset.id === id));
+  }
+  MEM.forEach(m => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.dataset.id = m.id; b.textContent = m.label; b.onclick = () => pick(m.id); chips.appendChild(b); });
+  pick('svickova');
+
+  function send(e) {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value;
+    if (!INQUIRY_EMAIL) { alert('Formulář zatím není napojený. Napište prosím přímo Adéle.'); return false; }
+    const body = 'Jméno: ' + v('f-jmeno') + '\nFirma: ' + v('f-firma') + '\nZájem: ' + v('f-co') + '\nKontakt: ' + v('f-kontakt') + '\n\n' + v('f-zprava');
+    location.href = 'mailto:' + INQUIRY_EMAIL + '?subject=' + encodeURIComponent('Only Taste: ' + v('f-co')) + '&body=' + encodeURIComponent(body);
+    return false;
+  }
+</script>
+</body>
+</html>
