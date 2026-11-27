@@ -47,7 +47,7 @@ html{-webkit-text-size-adjust:100%}
 <div style="font-family: Manrope, system-ui, sans-serif; color: #FBFAF6; background: #1B2533; width: 100%;">
   <header style="border-bottom: 1px solid #364254;">
     <nav style="max-width: 1280px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;">
-      <a href="#top" style="font-family: Fraunces, Georgia, serif; font-size: 28px; font-weight: 600; color: #FBFAF6; text-decoration: none;">only<span style="font-style: italic; font-weight: 400; color: #F1D27A;"> taste</span> <span style="font-family: Manrope, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #B9C0CC;">PRO CATERINGY</span></a>
+      <a href="#top" style="font-family: Fraunces, Georgia, serif; font-size: 28px; font-weight: 600; color: #FBFAF6; text-decoration: none;">only<span style="font-style: italic; font-weight: 400; color: #F1D27A;"> taste</span></a>
       <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 15px; font-weight: 500;">
         <a href="#koncepty" style="color: #FBFAF6; text-decoration: none;">Koncepty</a>
         <a href="#marketing" style="color: #FBFAF6; text-decoration: none;">Marketing</a>
@@ -258,7 +258,7 @@ html{-webkit-text-size-adjust:100%}
             <div style="font-size: 14px; color: #5A6272; margin-top: 4px;">{{s.note}}</div>
           </div>
         </sc-for>
-        <p style="margin: 24px 0 0; font-size: 15px; color: #3A4352;">Stanice: Svatomartinská husa krájená před hosty</p>
+        <p style="margin: 24px 0 0; font-size: 15px; color: #3A4352;">Stanice: kulajda a lesní houby na kváskovém chlebu, naběrané před hosty</p>
       </div>
     </div>
   </section>
@@ -463,7 +463,7 @@ class Component extends DCLogic {
     const mbase = 'overflow: hidden; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 12px; ';
     const accent = this.props.accent ?? '#B83A26';
     const mem = [
-      { id: 'kolace', photo: 'img/menu-kolace.jpg', label: 'Babiččiny kynuté koláče', title: 'Neděle u babičky', courses: ['Hovězí vývar s játrovými knedlíčky', 'Pečená kachna, zelí, karlovarský knedlík', 'Kynuté koláče s povidly a tvarohem', 'Bylinkový čaj ze zahrady'] },
+      { id: 'kolace', photo: 'img/menu-kolace.jpg', label: 'Babiččiny kynuté koláče', title: 'Neděle u babičky', courses: ['Hovězí vývar s játrovými knedlíčky', 'Guláš s houskovým knedlíkem', 'Kynuté koláče s povidly a tvarohem', 'Bylinkový čaj ze zahrady'] },
       { id: 'bramboraky', photo: 'img/menu-bramboraky.jpg', label: 'Bramboráky od táty', title: 'Táta u plotny', courses: ['Kyselo s houbami', 'Bramboráky s majoránkou a česnekem (stanice)', 'Uzené maso, křen, nakládaná okurka', 'Lívance s borůvkami'] },
       { id: 'svickova', photo: 'img/menu-svickova.jpg', label: 'Svíčková jako od mámy', title: 'Mámina svíčková', courses: ['Domácí paštika, brusinky, kvásek', 'Svíčková na smetaně, houskový knedlík', 'Šlehačka, brusinky, citron', 'Bábovka k pozdní kávě'] },
       { id: 'bologna', photo: 'img/menu-bologna.jpg', label: 'Boloňská z Bologne', title: 'Večer v Bologni', courses: ['Mortadella, parmazán, focaccia', 'Tagliatelle al ragù - válené před hosty', 'Cotoletta alla bolognese', 'Tiramisu z mascarpone'] },
@@ -506,7 +506,7 @@ class Component extends DCLogic {
         { dish: 'Dýňový krém s pečenými semínky', note: 'hokkaido, máslo, zakysaná smetana' },
         { dish: 'Tatarák z červené řepy', note: 'křen, kozí sýr, žitný chléb' },
         { dish: 'Bramboráky od táty', note: 'majoránka, česnek, smažené na stanici' },
-        { dish: 'Konfitované kachní stehno', note: 'červené zelí, bramborové pyré' },
+        { dish: 'Guláš v malém', note: 'hovězí guláš, mini houskový knedlík, cibulka' },
         { dish: 'Švestkové knedlíky', note: 'tvaroh, perník, rozpuštěné máslo' }
       ]
     };
