@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Adéla Teznerová · Only Taste</title>
-<meta name="description" content="Adéla Teznerová, kuchařka. Menu s příběhem a vaření na akcích pro vybrané cateringy a agentury v Praze.">
+<title>Only Taste · menu s příběhem pro cateringy a agentury</title>
+<meta name="description" content="Only Taste: kuchařka Adéla Teznerová. Menu s příběhem a vaření na akcích pro vybrané cateringy a agentury v Praze.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
@@ -30,7 +30,8 @@
 
   header { padding: 26px 0; }
   header .wrap { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
-  .name { font-size: 23px; text-decoration: none; }
+  .name { font-size: 27px; text-decoration: none; letter-spacing: -0.01em; }
+  .name em { color: var(--accent); }
   .name span { color: var(--soft); font-style: italic; }
   nav { display: flex; align-items: center; gap: 28px; font-family: 'Work Sans', sans-serif; font-size: 15px; }
   nav a { text-decoration: none; color: var(--soft); }
@@ -125,7 +126,7 @@
     form { padding: 22px; }
   }
   @media (max-width: 440px) {
-    .name span { display: none; }
+    
     nav a.btn { padding: 10px 16px; }
     .hero .photos { height: 300px; }
   }
@@ -135,7 +136,7 @@
 
 <header>
   <div class="wrap">
-    <a class="name" href="#">Adéla Teznerová <span>· Only Taste</span></a>
+    <a class="name" href="#">only <em>taste</em></a>
     <nav>
       <a href="#menu" class="hide-sm">Menu</a>
       <a href="#spoluprace" class="hide-sm">Spolupráce</a>
@@ -314,7 +315,7 @@
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Adéla Teznerová · Only Taste · IČO [IČO]</span>
+    <span>© 2026 Only Taste · IČO [IČO]</span>
     <span><a href="../files/Only-Taste-katalog-konceptu.pdf">Katalog menu (PDF)</a> · <a href="../files/Only-Taste-profil.pdf">Profil (PDF)</a></span>
   </div>
 </footer>
